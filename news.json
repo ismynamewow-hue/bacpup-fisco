@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:50:33.465Z",
+ "updated": "2026-11-28T21:29:52.161Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,15 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-11-28T13:55:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
   {
    "id": "8o2vjc",
    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -48,13 +57,13 @@
    "category": "crypto"
   },
   {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-11-27T22:12:51.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
+   "id": "1q16ddb",
+   "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+   "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+   "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed…",
+   "published": "2026-11-28T05:00:30.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "vqv8gg",
@@ -639,15 +648,6 @@
    "summary": "",
    "published": "2026-11-24T11:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "1wq6ahx",
-   "title": "EU to impose cap on Chinese hybrid EV imports next month",
-   "link": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
-   "summary": "Temporary quotas on vehicles entering the bloc will also apply to cars from the UK, Japan and Turkey The EU will next month impose its threatened caps on the number of Chinese hybrid cars that can be imported into the…",
-   "published": "2026-11-24T10:59:40.000Z",
-   "source": "The Guardian Business",
    "category": "economy"
   },
   {
