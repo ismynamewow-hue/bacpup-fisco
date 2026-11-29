@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:25:56.780Z",
+ "updated": "2026-11-29T19:28:38.714Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -13,11 +13,47 @@
  "items": [
   {
    "id": "1xklkxe",
-   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "title": "Why solo dining is a rising self-care trend",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "published": "2026-11-29T10:42:17.000Z",
+   "published": "2026-11-29T14:37:52.000Z",
    "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-11-29T13:22:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1ikjd6p",
+   "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+   "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+   "published": "2026-11-29T13:18:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "s99rks",
+   "title": "AI agents can already move money — who is accountable when they get it wrong?",
+   "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+   "published": "2026-11-29T11:30:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "7fgr5i",
+   "title": "Who will reap the riches of the AI Gilded Age?",
+   "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six…",
+   "published": "2026-11-29T11:00:07.000Z",
+   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -44,15 +80,6 @@
    "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
    "published": "2026-11-29T07:55:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-11-28T13:55:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -99,6 +126,15 @@
    "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed…",
    "published": "2026-11-28T05:00:30.000Z",
    "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1ex4lf0",
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "published": "2026-11-28T01:12:28.000Z",
+   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -165,15 +201,6 @@
    "category": "forex"
   },
   {
-   "id": "12i41r0",
-   "title": "What was Coinbase worth while Nasdaq was closed?",
-   "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on when you’d last checked the stock.",
-   "published": "2026-11-27T14:40:54.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "16jwhhe",
    "title": "Brazil's EWZ up 13% as Lula hands the finance ministry to a banker",
    "link": "https://investinglive.com/stocks/brazil-s-ewz-up-13-as-lula-hands-the-finance-ministry-to-a-banker/",
@@ -199,15 +226,6 @@
    "published": "2026-11-27T14:00:00.000Z",
    "source": "ECB",
    "category": "economy"
-  },
-  {
-   "id": "14w0qdw",
-   "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-   "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
-   "published": "2026-11-27T13:44:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "e4iy7k",
@@ -399,15 +417,6 @@
    "category": "economy"
   },
   {
-   "id": "y27zkk",
-   "title": "Norse Atlantic suspends all flights as it faces potential collapse",
-   "link": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
-   "summary": "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline.",
-   "published": "2026-11-26T14:28:22.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "rkxnwf",
    "title": "Millions of people to see average monthly mortgage payments rise by £100",
    "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
@@ -577,15 +586,6 @@
    "published": "2026-11-24T23:03:24.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1hbpde9",
-   "title": "Tech sell-off resumes as euphoria from Jensen Huang’s Nvidia return subsides",
-   "link": "https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang",
-   "summary": "Sell-off signals investors are bracing for further volatility in key AI sector driving economic growth worldwide Technology shares led a market retreat on Tuesday as caution returned after Jensen Huang’s extraordinary…",
-   "published": "2026-11-24T22:05:21.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
   },
   {
    "id": "ij3eeo",
