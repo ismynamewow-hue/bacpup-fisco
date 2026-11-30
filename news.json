@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:32:12.068Z",
+ "updated": "2026-11-30T10:58:01.772Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,20 +12,245 @@
  },
  "items": [
   {
-   "id": "1d7syk8",
-   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-   "published": "2026-11-30T00:02:13.000Z",
+   "id": "805pcm",
+   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+   "published": "2026-11-30T10:19:57.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "o1yfx5",
+   "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "published": "2026-11-30T10:17:10.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
   {
+   "id": "1dt5tu0",
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "published": "2026-11-30T10:13:20.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "174l7w3",
+   "title": "Piero Cipollone: Interview with The Asian Banker",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+   "summary": "",
+   "published": "2026-11-30T10:00:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "j39l2m",
+   "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+   "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
+   "published": "2026-11-30T09:56:39.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "13mhkkr",
+   "title": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-near-yearly-lows-as-the-fundamental-backdrop-remains-unfavourable/",
+   "summary": "Bitcoin continues to consolidate near the yearly lows as the improvement in risk sentiment hasn’t changed the negative macro backdrop. In fact, we haven’t got any positive catalyst backing the recent rebound in risk…",
+   "published": "2026-11-30T09:46:24.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "hdlgox",
+   "title": "Cyber Monday trading deals 2026: TradingView, Bookmap, Finviz and prop firms",
+   "link": "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/",
+   "summary": "Black Friday may officially be behind us, but Cyber Monday 2026 still offers some substantial discounts on trading platforms, stock research services, backtesting software, trading journals and prop-firm evaluations.…",
+   "published": "2026-11-30T09:40:42.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "ibm7gj",
-   "title": "What's a tax code? And why you should check yours",
+   "title": "Are you paying too much tax? Here's how to check",
    "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
    "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "published": "2026-11-30T00:01:31.000Z",
+   "published": "2026-11-30T09:33:20.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1ymmoi1",
+   "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+   "published": "2026-11-30T09:30:36.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "t7xuek",
+   "title": "Bank of England statement: Bank Sepah International Plc",
+   "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+   "summary": "Statement from the Bank of England on Bank Sepah International Plc",
+   "published": "2026-11-30T09:30:00.000Z",
+   "source": "Bank of England",
+   "category": "economy"
+  },
+  {
+   "id": "ll1bzd",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "published": "2026-11-30T09:13:09.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1k1165h",
+   "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+   "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+   "published": "2026-11-30T09:09:56.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "19urkbj",
+   "title": "German state inflation readings hint at a softer November CPI print",
+   "link": "https://investinglive.com/news/german-state-inflation-readings-hint-at-a-softer-november-cpi-print/",
+   "summary": "The state readings released around the same time: Bavaria November CPI +2.6% vs +2.8% y/y prior North Rhine Westphalia November CPI +2.5% vs +2.7% y/y prior Saxony November CPI +2.8% vs +2.9% y/y prior…",
+   "published": "2026-11-30T09:07:03.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1t8qp9k",
+   "title": "Market outlook for the week of 30th November - 4th December",
+   "link": "https://investinglive.com/forex/market-outlook-for-the-week-of-30th-november-4th-december/",
+   "summary": "This week will start slow, with the GDP m/m release in Canada being the only notable economic event on Monday. The following day, we will get the manufacturing PMIs for the Eurozone, the U.K., and the U.S. along with…",
+   "published": "2026-11-30T08:52:22.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "yi5nnq",
+   "title": "Gold's rebound pauses as traders shift focus to key US data and the FOMC decision",
+   "link": "https://investinglive.com/commodities/gold-s-rebound-pauses-as-traders-shift-focus-to-key-us-data-and-the-fomc-decision/",
+   "summary": "Gold rebounded in the final part of last week as forced liquidations from the stock market selloff eased after an improvement in risk sentiment. There was no catalyst backing the move, so it was likely just broad…",
+   "published": "2026-11-30T08:41:16.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1yqpbbc",
+   "title": "European stock market open: Dip buyers keep the good times rolling, look to end November on a high",
+   "link": "https://investinglive.com/stocks/european-stock-market-open-dip-buyers-keep-the-good-times-rolling-look-to-end-november-on-a-high/",
+   "summary": "Eurostoxx +0.8% Germany DAX +0.6% France CAC 40 +0.5% UK FTSE +0.4% Spain IBEX +1.1% Italy FTSE MIB +0.8% Well, well, well. November might have one last consolation prize for equity investors after all. European stocks…",
+   "published": "2026-11-30T08:16:22.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1k0ldq9",
+   "title": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
+   "link": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
+   "summary": "Switzerland Q3 GDP -0.1% vs +0.2% q/q expected Prior +1.9%; revised to +1.7% Switzerland Q3 GDP +2.7% vs +3.2% y/y expected Prior +2.8%; revised to +2.5% The headline estimate seems poor but after adjusting for…",
+   "published": "2026-11-30T08:00:20.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "difl7d",
+   "title": "US futures push higher but dip buyers still have a point to prove",
+   "link": "https://investinglive.com/stocks/us-futures-push-higher-but-dip-buyers-still-have-a-point-to-prove/",
+   "summary": "It looks like dip buyers are coming back for seconds after the Thanksgiving holiday. However, are they biting off more than they can chew this time around? Let's see. US futures are looking upbeat again to start the…",
+   "published": "2026-11-30T07:45:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ybapk7",
+   "title": "What are the main events for today?",
+   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
+   "summary": "EUROPEAN SESSION In the European session, the main highlight is the German inflation data which is expected to ease due to the significant selloff in energy prices during November. The data won't change anything for…",
+   "published": "2026-11-30T07:31:19.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "6r95bw",
+   "title": "Nasdaq futures are finding their feet again. Is this more than a relief rally?",
+   "link": "https://investinglive.com/stocks/nasdaq-futures-are-finding-their-feet-again-is-this-more-than-a-relief-rally/",
+   "summary": "Nasdaq futures are finding their feet again. Is this more than a relief rally? Two tests of the 25,000 area, improving order flow and a strong start to the week are encouraging for Nasdaq bulls. But buyers still have…",
+   "published": "2026-11-30T07:28:59.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "n632a6",
+   "title": "Germany's inflation woes deepen as import prices jump 12.2% in October",
+   "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
+   "summary": "Germany October import prices +1.8% vs +1.1% m/m expected Prior +2.1% Germany October import prices +12.2% vs +11.7% y/y expected Prior +10.4% German import prices continue to push up in October, with the annual…",
+   "published": "2026-11-30T07:00:26.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1krcuyl",
+   "title": "German retail sales rebound in October but fall short of expectations",
+   "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
+   "summary": "Germany October retail sales +0.5% vs +1.5% m/m expected Prior -2.0%; revised to -1.8% Germany October retail sales -2.1% vs -1.5% y/y expected Prior -2.3%; revised to -2.0% German retail sales may have bounced back in…",
+   "published": "2026-11-30T07:00:15.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ciniu4",
+   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+   "published": "2026-11-30T06:07:45.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-11-30T06:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "13rytph",
+   "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+   "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+   "published": "2026-11-30T04:44:54.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "viwzox",
+   "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+   "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+   "published": "2026-11-30T03:00:46.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1d7syk8",
+   "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "published": "2026-11-30T00:02:13.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -35,24 +260,6 @@
    "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
    "published": "2026-11-29T23:10:47.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1xklkxe",
-   "title": "Why solo dining is a rising self-care trend",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "published": "2026-11-29T14:37:52.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-11-29T13:22:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -120,15 +327,6 @@
    "category": "crypto"
   },
   {
-   "id": "9dr3rs",
-   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-   "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-   "published": "2026-11-28T10:31:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "khkpwd",
    "title": "Boris Vujčić: Interview with Kurier",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
@@ -136,15 +334,6 @@
    "published": "2026-11-28T08:00:00.000Z",
    "source": "ECB",
    "category": "economy"
-  },
-  {
-   "id": "1dlq2qt",
-   "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-   "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
-   "published": "2026-11-28T07:43:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1q16ddb",
@@ -165,69 +354,6 @@
    "category": "economy"
   },
   {
-   "id": "vqv8gg",
-   "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-   "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management.",
-   "published": "2026-11-27T21:15:29.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1b8ns80",
-   "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-   "link": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
-   "published": "2026-11-27T19:23:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1b62sje",
-   "title": "At the close: S&P 500 records best week since April 2025",
-   "link": "https://investinglive.com/stocks/at-the-close-s-p-500-records-best-week-since-april-2025/",
-   "summary": "What a difference a week makes. US equities capped a remarkable turnaround in holiday-shortened trading on Friday, with the major indexes building on Wednesday's gains as investors piled back into technology stocks.…",
-   "published": "2026-11-27T18:17:00.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1yuqas1",
-   "title": "China sets March 2027 rollout for blockchain identity regulations",
-   "link": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "China has issued new regulations governing blockchain-based digital identities, setting rules for cross-platform verification and data privacy.",
-   "published": "2026-11-27T17:37:23.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "xole6y",
-   "title": "US stock markets climb to the highs of the day as tech leads",
-   "link": "https://investinglive.com/stocks/us-stock-markets-climb-to-the-highs-of-the-day-as-tech-leads/",
-   "summary": "The S&P 500 is at the highs of today's holiday-shortened session. Futures were strong ahead of the open but there was some immediate selling after the bell. That knocked the S&P 500 down to 7182 but it's since climbed…",
-   "published": "2026-11-27T15:56:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "19x5dvd",
-   "title": "IRGC Navy commander says breaking the US naval blockade is imminent",
-   "link": "https://investinglive.com/commodities/irgc-navy-commander-says-breaking-the-us-naval-blockade-is-imminent/",
-   "summary": "Iran's Revolutionary Guard is making huge amounts of noise today about breaking the US naval blockade. The Commander of the Iranian Revolutionary Guard’s naval forces said zero hour for breaking the naval blockade is…",
-   "published": "2026-11-27T15:13:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "16jwhhe",
-   "title": "Brazil's EWZ up 13% as Lula hands the finance ministry to a banker",
-   "link": "https://investinglive.com/stocks/brazil-s-ewz-up-13-as-lula-hands-the-finance-ministry-to-a-banker/",
-   "summary": "Markets are pricing a Brazil without a fiscal crisis The iShares MSCI Brazil ETF is up 13% in premarket trading after Lula named Bradesco chairman Luiz Carlos Trabuco Cappi as his finance minister for the term starting…",
-   "published": "2026-11-27T14:15:22.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "16t7d3h",
    "title": "Amazon’s sale deals deceive customers, thinktank alleges",
    "link": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
@@ -246,15 +372,6 @@
    "category": "economy"
   },
   {
-   "id": "e4iy7k",
-   "title": "October US advance goods trade balance -149.5B vs -133.0B expected",
-   "link": "https://investinglive.com/news/october-us-advance-goods-trade-balance-149-5b-vs-133-0b-expected/",
-   "summary": "Prior was -135.9B That's going leave a dent in GDP forecasts. Elsewhere: Wholesale inventories +0.9% vs +0.8% prior Retail inventories ex autos +0.6% vs +0.7% prior The inventory data should somewhat offset the drag…",
-   "published": "2026-11-27T13:31:07.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "u36716",
    "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
@@ -271,69 +388,6 @@
    "published": "2026-11-27T13:21:56.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "su38hn",
-   "title": "Green Friday: US stock futures surge as the AI trade comes back to life",
-   "link": "https://investinglive.com/stocks/green-friday-us-stock-futures-surge-as-the-ai-trade-comes-back-to-life/",
-   "summary": "he rebound in US equity markets is picking up steam after the Thanksgiving holiday. S&P 500 futures are up 1.7% while Nasdaq futures are up 2.4% as the technology rebound that started on Wednesday accelerates. US…",
-   "published": "2026-11-27T13:15:37.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "jt80qz",
-   "title": "investingLive European session wrap: Post-Thanksgiving optimism lifts stocks, gold",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-thanksgiving-optimism-lifts-stocks-gold/",
-   "summary": "Headlines: S&P 500 rebounds as growth concerns ease and Nvidia lifts sentiment, but underlying macro headwinds remain unchanged Reminder: Wall Street is back today but will dip buyers have the last laugh? Gold extends…",
-   "published": "2026-11-27T12:53:23.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "ntk7xt",
-   "title": "Black Friday's Record Spending Trap: Why Good Economic News Isn't Always Good Market News",
-   "link": "https://investinglive.com/education/black-friday-s-record-spending-trap-why-good-economic-news-isn-t-always-good-market-news/",
-   "summary": "Black Friday could deliver another record-breaking day for US consumer spending, with unprecedented retail sales painting a picture of remarkable consumer resilience. And yet financial markets could still respond…",
-   "published": "2026-11-27T12:40:16.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "xic04s",
-   "title": "S&P 500 rebounds as growth concerns ease and Nvidia lifts sentiment, but underlying macro headwinds remain unchanged",
-   "link": "https://investinglive.com/stocks/s-p-500-rebounds-as-growth-concerns-ease-and-nvidia-lifts-sentiment-but-underlying-macro-headwinds-remain-unchanged/",
-   "summary": "The S&P 500 rebounded this week as growth concerns peaked in the near-term and the news of Jensen Huang being reinstated as Nvidia CEO following pressure from the White House improved the risk sentiment. The recent…",
-   "published": "2026-11-27T12:38:16.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1wwvwq9",
-   "title": "How have interest rate expectations changed after this week's events?",
-   "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-10/",
-   "summary": "Rate hikes by year-end BoC: 20 bps (81% probability of rate hike at the next meeting) 2027: 110 bps BoE: 24 bps (95% probability of rate hike at the next meeting) 2027: 83 bps RBNZ: 21 bps (84% probability of rate hike…",
-   "published": "2026-11-27T11:28:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "l4pmd",
-   "title": "Solana remains mostly rangebound as the negative macro backdrop limits the recovery. What's next?",
-   "link": "https://investinglive.com/cryptocurrency/solana-remains-mostly-rangebound-as-the-negative-macro-backdrop-limits-the-recovery-what-s-next/",
-   "summary": "Solana has been consolidating near recent lows as the crypto market remains under pressure from tightening financial conditions. There has been some broad short-covering, but no positive catalyst backing the move. Keep…",
-   "published": "2026-11-27T10:40:02.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "bxor6m",
-   "title": "Connecting the dots: When does the AI selloff become a Fed problem?",
-   "link": "https://investinglive.com/education/connecting-the-dots-when-does-the-ai-selloff-become-a-fed-problem/",
-   "summary": "At what point does Nvidia's falling share price become the Fed's headache? Now, wait a second. That sounds a little silly, doesn't it? But given how much of the US economic growth story is riding on AI these days, I…",
-   "published": "2026-11-27T10:39:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "kyhuea",
@@ -372,24 +426,6 @@
    "category": "economy"
   },
   {
-   "id": "1lhmjnm",
-   "title": "UK to pay 'participation' fee to deliver EU deals",
-   "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-   "summary": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-   "published": "2026-11-26T23:17:12.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1dz2iq2",
-   "title": "Asia made a big AI bet on Nvidia. What happens now?",
-   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-   "published": "2026-11-26T23:08:12.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "12ce384",
    "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
    "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
@@ -423,24 +459,6 @@
    "summary": "Bank of England, PRA, FCA and PSR review Memorandum of Understanding in relation to payment systems in the UK",
    "published": "2026-11-26T15:00:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "rkxnwf",
-   "title": "Millions of people to see average monthly mortgage payments rise by £100",
-   "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-   "summary": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-   "published": "2026-11-26T14:00:20.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1a8mvwn",
-   "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-   "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-   "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-   "published": "2026-11-26T13:40:46.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -684,24 +702,6 @@
    "summary": "Amid air chaos, travelers will have to navigate an outdated system (and complex company policies if it all goes wrong) Millions of people are planning to fly in the US over the Thanksgiving holiday, just two weeks…",
    "published": "2026-11-23T11:00:56.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1v6ozw3",
-   "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-   "summary": "",
-   "published": "2026-11-23T10:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "o6wdco",
-   "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-   "summary": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
-   "published": "2026-11-23T10:00:00.000Z",
-   "source": "Bank of England",
    "category": "economy"
   }
  ]
