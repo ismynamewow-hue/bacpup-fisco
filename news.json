@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:54:34.757Z",
+ "updated": "2026-12-02T12:50:44.882Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,40 +12,382 @@
  },
  "items": [
   {
-   "id": "hndxd3",
-   "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-   "published": "2026-12-01T14:47:42.000Z",
+   "id": "oolly9",
+   "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
+   "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF.",
+   "published": "2026-12-02T12:38:26.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "2w0npb",
+   "title": "Where will Warren Buffett's billions go?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+   "published": "2026-12-02T12:31:42.000Z",
    "source": "BBC Business",
    "category": "economy"
+  },
+  {
+   "id": "s746us",
+   "title": "Dutch cop jailed for stealing crypto using police records",
+   "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.",
+   "published": "2026-12-02T12:13:07.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "9a0vb8",
+   "title": "Zcash remains rangebound amid lack of fresh catalysts as macro headwinds continue to dominate",
+   "link": "https://investinglive.com/cryptocurrency/zcash-remains-rangebound-amid-lack-of-fresh-catalysts-as-macro-headwinds-continue-to-dominate/",
+   "summary": "Zcash has shown some resilience recently, but the macro backdrop remains negative for the cryptocurrency. Like the rest of the crypto market, Zcash remains sensitive to changes in liquidity and financial conditions.…",
+   "published": "2026-12-02T11:10:08.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1fga9mc",
+   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
+   "published": "2026-12-02T11:05:55.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1498hlq",
+   "title": "Open second bank account in case of cyber shutdown, Britons told",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+   "published": "2026-12-02T10:56:34.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1ijxrxi",
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+   "published": "2026-12-02T10:51:48.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "n7uqf6",
+   "title": "Crude oil extends gains amid prolonged Middle East tensions as Trump rules out a deal with Iran",
+   "link": "https://investinglive.com/commodities/crude-oil-extends-gains-amid-prolonged-middle-east-tensions-as-trump-rules-out-a-deal-with-iran/",
+   "summary": "Crude oil rallied yesterday despite no catalyst backing the move. The culprit might have been a key technical breakout. On the news front, Trump said yesterday that regime change in Iran would be acceptable and…",
+   "published": "2026-12-02T10:33:19.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "iq5ter",
+   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
+   "published": "2026-12-02T10:32:23.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "5taots",
+   "title": "Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling",
+   "link": "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
+   "summary": "The eurozone labour market showed further signs of softening in October, with the unemployment rate rising to 6.6% from 6.5% in September. The reading also marked an increase from 6.3% recorded in October 2025,…",
+   "published": "2026-12-02T10:14:33.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "yf25o3",
+   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+   "published": "2026-12-02T09:51:47.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "gmoexg",
+   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+   "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+   "published": "2026-12-02T09:37:40.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "qnciqm",
+   "title": "Bitcoin remains under pressure near yearly lows as Fed rate hike bets increase amid strong US data",
+   "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-near-yearly-lows-as-fed-rate-hike-bets-increase-amid-strong-us-data/",
+   "summary": "Bitcoin is still consolidating near the yearly lows as the macro backdrop remains negative for the crypto market. Yesterday’s strong US data added further pressure by triggering a hawkish repricing. In fact, both the…",
+   "published": "2026-12-02T09:28:04.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "maeu74",
+   "title": "Higher real yields and a stronger US dollar keep weighing on gold as Fed rate hike bets increase",
+   "link": "https://investinglive.com/commodities/higher-real-yields-and-a-stronger-us-dollar-keep-weighing-on-gold-as-fed-rate-hike-bets-increase/",
+   "summary": "Gold dropped to a new weekly low yesterday after a couple of strong US data prints triggered a hawkish repricing. In fact, both the US ISM Manufacturing PMI and the US Job Openings reports beat expectations, with…",
+   "published": "2026-12-02T09:03:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1s92nsv",
+   "title": "ECB publishes new digital euro progress report",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "summary": "",
+   "published": "2026-12-02T09:00:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "o4hlnd",
+   "title": "Gold price outlook: A potential major reversal puts $4,000 back on my radar",
+   "link": "https://investinglive.com/commodities/gold-price-outlook-a-potential-major-reversal-puts-4-000-back-on-my-radar/",
+   "summary": "Gold may be in the early stages of something considerably bigger than an intraday recovery. While it is too early to call a major bottom, there are some encouraging developments beneath the surface that make me…",
+   "published": "2026-12-02T08:58:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "afq33v",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "summary": "",
+   "published": "2026-12-02T08:40:00.000Z",
+   "source": "ECB",
+   "category": "economy"
+  },
+  {
+   "id": "697z40",
+   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
+   "published": "2026-12-02T08:32:09.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "oxufyw",
+   "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
+   "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+   "summary": "Prior 1.5% CPI M/M -0.3% vs -0.2% expected Prior +0.2% Core CPI Y/Y +0.6% vs +0.5% prior The monthly CPI fell by 0.3% in November, while the annual inflation rate eased to 1.4%. The monthly decline was driven by lower…",
+   "published": "2026-12-02T07:30:06.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ybapm1",
+   "title": "What are the main events for today?",
+   "link": "https://investinglive.com/news/what-are-the-main-events-for-today-98/",
+   "summary": "EUROPEAN SESSION In the European session, the only highlight is the Swiss CPI report which is expected to show an easing in headline annual inflation to 1.4% vs 1.5% in the prior month. Like for everyone else, the…",
+   "published": "2026-12-02T07:15:36.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1bncdo0",
+   "title": "Trading Sphere Spreads Christmas Cheer with Santa's Bag Promotion",
+   "link": "https://investinglive.com/education/trading-sphere-spreads-christmas-cheer-with-santa-s-bag-promotion/",
+   "summary": "Trading Sphere has announced the launch of Santa’s Bag , a Christmas trading competition running from 1 to 25 December 2026. Starting with a prize pool of $5,000, the campaign invites eligible clients to take part in a…",
+   "published": "2026-12-02T07:02:46.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1tu6l23",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "published": "2026-12-02T06:18:01.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-02T06:00:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "ycbk8w",
+   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "published": "2026-12-02T05:55:50.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1xzc6gf",
+   "title": "FX option expiries for 2 December 10am New York cut",
+   "link": "https://investinglive.com/orders/fx-option-expiries-for-2-december-10am-new-york-cut/",
+   "summary": "There are just a couple of key expiry levels to take note of on the day, as highlighted in bold below. The first being for EUR/USD at the 1.0900 level, though the strike is a modest distance away from the current spot…",
+   "published": "2026-12-02T05:44:01.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1kcr60i",
+   "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
+   "summary": "Headlines: Strong US labour data gets dollar bulls dreaming of a payrolls beat Intervention risks gather for USD/JPY as dollar bulls tempt fate again PBOC sets yuan fixing at 6.7079 today but Beijing's message remains…",
+   "published": "2026-12-02T05:23:33.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "tzfn24",
+   "title": "Japan may be ready to turn the page on deflation, government adviser suggests",
+   "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
+   "summary": "Its not the first time we're hearing this and it won't be the last surely. Japan's government economic adviser, Toshihiro Nagahama, is out with some interesting remarks to Reuters today: The possibility of Japan…",
+   "published": "2026-12-02T05:02:04.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "19xrpy4",
+   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+   "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
+   "published": "2026-12-02T04:57:34.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "hndxd3",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "published": "2026-12-02T04:40:45.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "20411h",
+   "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+   "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security…",
+   "published": "2026-12-02T04:13:24.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "lorxyv",
+   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
+   "published": "2026-12-02T01:42:59.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "vg7lu1",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "published": "2026-12-02T01:10:27.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "gz3jmu",
+   "title": "Could hackers take control of your car?",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "published": "2026-12-02T00:49:42.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1gor5r2",
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+   "published": "2026-12-02T00:09:36.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "u3wuug",
+   "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+   "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+   "summary": "‘Oracle of Omaha’ led Berkshire for more than 50 years and made investing in firms understandable and accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Business live – latest updates Warren…",
+   "published": "2026-12-02T00:06:02.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "14ddaku",
+   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+   "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
+   "published": "2026-12-01T23:23:33.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "vxij6w",
+   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+   "published": "2026-12-01T22:25:41.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
   },
   {
    "id": "1qesqs",
    "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
    "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "summary": "The discount retailer is put on the market just days after the collapse of rival Poundland",
-   "published": "2026-12-01T14:33:23.000Z",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "published": "2026-12-01T22:23:25.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
   {
-   "id": "1xnrzud",
-   "title": "AI stocks outlook for 2027 as Nvidia’s Jensen Huang faces questions on Capitol Hill",
-   "link": "https://investinglive.com/stocks/ai-stocks-outlook-for-2027-as-nvidia-s-jensen-huang-faces-questions-on-capitol-hill/",
-   "summary": "What if the AI payoff takes another year? The stocks with the most at stake Investors are watching Nvidia as CEO Jensen Huang faces questions on Capitol Hill. The bigger question for AI stocks heading into 2027 is who…",
-   "published": "2026-12-01T14:00:19.000Z",
-   "source": "investingLive",
-   "category": "forex"
+   "id": "udu39f",
+   "title": "Binance admits delay in firing executive over suspicious transfers",
+   "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+   "published": "2026-12-01T22:13:01.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
   },
   {
-   "id": "pr80zw",
-   "title": "Bitcoin remains in a trading range but the buyers are making more of a play",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-in-a-trading-range-but-the-buyers-are-making-more-of-a-play/",
-   "summary": "If you watched yesterday’s Bitcoin video ( watch here ), the technical bias favored the sellers with the price below the 100- and 200-hour moving averages near $60,000. The downside target was the swing area between…",
-   "published": "2026-12-01T13:59:15.000Z",
-   "source": "investingLive",
-   "category": "forex"
+   "id": "5riq2c",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the…",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+   "published": "2026-12-01T21:00:00.000Z",
+   "source": "Federal Reserve",
+   "category": "economy"
+  },
+  {
+   "id": "x770xf",
+   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+   "link": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+   "summary": "Rare outage that delayed and canceled thousands of US flights happened after failed installation of fiber optic line The communications outage that saw flights cancelled across the US last month was caused by the bad…",
+   "published": "2026-12-01T18:36:16.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
+  {
+   "id": "1buypca",
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "published": "2026-12-01T17:09:44.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
   },
   {
    "id": "1lsv1go",
@@ -57,51 +399,6 @@
    "category": "economy"
   },
   {
-   "id": "64j9kn",
-   "title": "ECB digital euro initiative draws interest from 130 institutions",
-   "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
-   "published": "2026-12-01T13:53:35.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "v8qzfy",
-   "title": "BoE's Breeden: We've seen a lot of downside news on inflation since the November forecast",
-   "link": "https://investinglive.com/central-banks/boe-s-breeden-we-ve-seen-a-lot-of-downside-news-on-inflation-since-the-november-forecast/",
-   "summary": "Comments from Bank of England Deputy Governor Sarah Breeden: For now, the case for a further increase in Bank Rate is in play but not assured I do not see evidence that we are behind the curve in our policy response…",
-   "published": "2026-12-01T13:47:12.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-01T13:33:56.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "17kbej6",
-   "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-   "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
-   "published": "2026-12-01T13:30:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1y1l08q",
-   "title": "Morning Kickstart: U.S. stock futures rally and the dollar is mixed ahead of ISM and JOLTS",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-u-s-stock-futures-rally-and-the-dollar-is-mixed-ahead-of-ism-and-jolts/",
-   "summary": "U.S. stock futures are higher to start December, led by a 265-point gain in Nasdaq futures. Treasury yields are also higher, with the 10-year back above 5%. The dollar’s response is mixed. It’s higher against the yen…",
-   "published": "2026-12-01T13:19:15.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "161u3qf",
    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
    "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
@@ -109,78 +406,6 @@
    "published": "2026-12-01T13:17:16.000Z",
    "source": "Bank of England",
    "category": "economy"
-  },
-  {
-   "id": "14hypwl",
-   "title": "Judge backs six-week deadline to return crypto from Binance hack",
-   "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
-   "published": "2026-12-01T13:05:43.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1buypca",
-   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
-   "published": "2026-12-01T13:03:57.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "16xr8qn",
-   "title": "Why markets price in interest rate changes before central banks signal them",
-   "link": "https://investinglive.com/education/why-markets-price-in-interest-rate-changes-before-central-banks-signal-them/",
-   "summary": "Financial markets are forward-looking by nature. Rather than waiting for central banks to announce a change in monetary policy, traders constantly try to anticipate what policymakers will do over the coming 6–12…",
-   "published": "2026-12-01T13:01:25.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1j2o7so",
-   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-   "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-   "published": "2026-12-01T12:47:02.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1ql5ns5",
-   "title": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
-   "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
-   "summary": "Articles: Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments Crude oil is caught between Middle East tensions and weakening demand risks What could slow…",
-   "published": "2026-12-01T12:27:56.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1z7jo9",
-   "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-   "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
-   "published": "2026-12-01T11:51:15.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1vv5xbe",
-   "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-   "published": "2026-12-01T11:49:59.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "bqmsud",
-   "title": "Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments",
-   "link": "https://investinglive.com/cryptocurrency/solana-consolidates-near-recent-lows-as-a-lasting-recovery-hinges-on-the-fed-and-middle-east-developments/",
-   "summary": "Solana continues to consolidate near recent lows amid the lack of meaningful catalysts and fundamental changes. The recent rebound in risk assets hasn't been backed by any meaningful change in the macro backdrop, with…",
-   "published": "2026-12-01T11:44:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1lrupsb",
@@ -210,33 +435,6 @@
    "category": "economy"
   },
   {
-   "id": "148llc6",
-   "title": "Crude oil is caught between Middle East tensions and weakening demand risks",
-   "link": "https://investinglive.com/commodities/crude-oil-is-caught-between-middle-east-tensions-and-weakening-demand-risks/",
-   "summary": "Crude oil continues to consolidate as the lack of meaningful changes in the Middle East situation keeps the price action rangebound. On the news front, Netanyahu continues to push for military action against Iran, but…",
-   "published": "2026-12-01T10:45:16.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "f8iban",
-   "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.",
-   "published": "2026-12-01T10:40:06.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1h1lk17",
-   "title": "What could slow Anthropic’s momentum?",
-   "link": "https://investinglive.com/education/what-could-slow-anthropic-s-momentum/",
-   "summary": "Anthropic raised $81.34 billion in its IPO, or $107 billion including a parallel private share sale to investors, beating SpaceX’s record set in June. On its trading debut, ANT opened 34% higher and closed up 17% from…",
-   "published": "2026-12-01T10:34:29.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "65zvjd",
    "title": "How Nvidia became a money-making machine worth trillions",
    "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
@@ -246,129 +444,12 @@
    "category": "economy"
   },
   {
-   "id": "1qlqq9p",
-   "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
-   "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
-   "summary": "Prior +4.0% Core CPI +2.4% vs +2.6 y/y expected Prior +2.6% Eurozone annual inflation is expected to have eased to 3.7% in November, down from 4.0% in October amid lower energy prices. Looking at the main components,…",
-   "published": "2026-12-01T10:00:14.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "15lklqu",
-   "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-   "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Attackers converted $133 million stolen from Crédit Mutuel Arkéa into crypto, making the bank hack November’s largest crypto-linked theft.",
-   "published": "2026-12-01T09:49:59.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "19bm08j",
-   "title": "Ethereum's rebound lacks fundamental backing as macro headwinds persist. What's next?",
-   "link": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
-   "summary": "Ethereum continues to consolidate near the yearly lows as the lack of meaningful catalysts and changes in fundamentals is keeping the price action rangebound. The recent rebound in risk assets hasn't been backed by any…",
-   "published": "2026-12-01T09:43:17.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "gv0htq",
-   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-   "published": "2026-12-01T09:43:07.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "c4f1oy",
-   "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-   "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
-   "published": "2026-12-01T08:49:40.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "90q5jl",
-   "title": "RBA Governor Bullock sees significant growth slowdown as markets expect two rate cuts in 2027",
-   "link": "https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/",
-   "summary": "In her latest remarks, RBA Governor Michele Bullock highlighted persistent inflation concerns while acknowledging that economic growth is set to slow significantly. Markets have shifted towards a more dovish outlook…",
-   "published": "2026-12-01T08:40:39.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1tm065d",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "published": "2026-12-01T08:40:34.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1vjzkk9",
-   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-   "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations.",
-   "published": "2026-12-01T08:25:07.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "vlum12",
    "title": "Piero Cipollone: Interview with The Banker",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
    "summary": "",
    "published": "2026-12-01T08:00:00.000Z",
    "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "193k72m",
-   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-   "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today.",
-   "published": "2026-12-01T04:30:35.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1tu6l23",
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-   "published": "2026-12-01T02:56:04.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "pq4zda",
-   "title": "US issues rare warning over risks of doing business in China",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-   "published": "2026-12-01T01:55:03.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1o85b0q",
-   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-   "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
-   "published": "2026-12-01T00:37:27.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "ds8ihk",
-   "title": "East Midlands Railway to enter public ownership in May",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-   "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
-   "published": "2026-11-30T18:28:22.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -405,33 +486,6 @@
    "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a…",
    "published": "2026-11-30T12:00:53.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "4tq2i7",
-   "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-   "link": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
-   "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week…",
-   "published": "2026-11-30T11:00:58.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "o1yfx5",
-   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "published": "2026-11-30T10:17:10.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1dt5tu0",
-   "title": "Should I fix my energy bill? Four things to consider as prices soar",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "published": "2026-11-30T10:13:20.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -588,15 +642,6 @@
    "category": "economy"
   },
   {
-   "id": "560thn",
-   "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-   "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-   "summary": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right…",
-   "published": "2026-11-26T12:00:22.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "19ls5ih",
    "title": "Financial Policy Committee Record – November 2026",
    "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
@@ -624,12 +669,12 @@
    "category": "markets"
   },
   {
-   "id": "1rvt43f",
-   "title": "Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
-   "link": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
-   "summary": "Federal judge Loren L AliKhan grants preliminary injunction in ABC’s favor after network sued FCC in August The federal judge Loren L AliKhan on Wednesday granted a preliminary injunction blocking the Brendan Carr-led…",
-   "published": "2026-11-26T02:52:47.000Z",
-   "source": "The Guardian Business",
+   "id": "1qupxve",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "published": "2026-11-25T20:00:00.000Z",
+   "source": "Federal Reserve",
    "category": "economy"
   },
   {
@@ -637,15 +682,6 @@
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "published": "2026-11-25T20:00:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "1qupxve",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "published": "2026-11-25T20:00:00.000Z",
    "source": "Federal Reserve",
    "category": "economy"
@@ -676,51 +712,6 @@
    "published": "2026-11-25T14:29:00.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "1gt06pg",
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "summary": "",
-   "published": "2026-11-25T10:00:00.000Z",
-   "source": "ECB",
-   "category": "economy"
-  },
-  {
-   "id": "izx30",
-   "title": "Regulators implement growth-friendly securitisation reforms",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-   "summary": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
-   "published": "2026-11-25T10:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "87ptap",
-   "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-   "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-   "summary": "The product, the first one beyond event contracts, was introduced in May.",
-   "published": "2026-11-24T23:03:24.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "1wfrx2d",
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "published": "2026-11-24T19:00:00.000Z",
-   "source": "Federal Reserve",
-   "category": "economy"
-  },
-  {
-   "id": "1wo0xwi",
-   "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-   "summary": "Daniel E. Pinto has been appointed as an external member of the Financial Policy Committee.",
-   "published": "2026-11-24T16:00:00.000Z",
-   "source": "Bank of England",
-   "category": "economy"
   }
  ]
 }
