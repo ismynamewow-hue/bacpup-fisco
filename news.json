@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:35:05.172Z",
+ "updated": "2026-12-05T08:44:43.725Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,33 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "1l1aj2t",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+   "published": "2026-12-05T07:46:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1afvpk1",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "published": "2026-12-05T02:34:15.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "76xqmf",
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "published": "2026-12-05T02:08:26.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
   {
    "id": "1ytc2p8",
    "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
@@ -80,15 +107,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "published": "2026-12-04T21:14:42.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "1afvpk1",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "published": "2026-12-04T21:13:36.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -309,15 +327,6 @@
    "category": "forex"
   },
   {
-   "id": "1aeb757",
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
-   "published": "2026-12-04T13:49:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "14cqq8l",
    "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
    "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
@@ -440,15 +449,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
    "published": "2026-12-04T00:09:49.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
-   "id": "76xqmf",
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-   "published": "2026-12-03T22:51:27.000Z",
    "source": "BBC Business",
    "category": "economy"
   },
@@ -675,15 +675,6 @@
    "summary": "Statement from the Bank of England on Bank Sepah International Plc",
    "published": "2026-11-30T09:30:00.000Z",
    "source": "Bank of England",
-   "category": "economy"
-  },
-  {
-   "id": "khkpwd",
-   "title": "Boris Vujčić: Interview with Kurier",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "summary": "",
-   "published": "2026-11-28T08:00:00.000Z",
-   "source": "ECB",
    "category": "economy"
   }
  ]
