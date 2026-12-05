@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:44:43.725Z",
+ "updated": "2026-12-05T17:43:07.796Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -11,6 +11,60 @@
   "The Guardian Business /business/rss": 12
  },
  "items": [
+  {
+   "id": "u6z6xy",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "published": "2026-12-05T16:58:33.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1k59sc0",
+   "title": "It's all coming undone in bitcoin as the cryptographic crash continues",
+   "link": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
+   "summary": "Bitcoin is in the dumps. It's down another 11% at $42,598 as the dramatic fall continues. In October it was at $86,964 so it's been cut in half in two months. Most of the damage is just in the past three days as it's…",
+   "published": "2026-12-05T15:34:35.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1la066y",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-05T14:31:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1fqc11r",
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+   "published": "2026-12-05T14:23:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1p5uoft",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+   "published": "2026-12-05T10:23:00.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1qz49ia",
+   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+   "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the…",
+   "published": "2026-12-05T10:00:24.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
+  },
   {
    "id": "1l1aj2t",
    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -62,15 +116,6 @@
    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "published": "2026-12-04T22:46:06.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
-   "id": "1la066y",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": "2026-12-04T22:28:34.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
   },
@@ -228,15 +273,6 @@
    "category": "crypto"
   },
   {
-   "id": "1d7hqeh",
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-   "published": "2026-12-04T17:02:57.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "2zwlc",
    "title": "European stocks close mixed, but all five major indices gain for the week",
    "link": "https://investinglive.com/stocks/european-stocks-close-mixed-but-all-five-major-indices-gain-for-the-week/",
@@ -262,15 +298,6 @@
    "published": "2026-12-04T16:08:28.000Z",
    "source": "investingLive",
    "category": "forex"
-  },
-  {
-   "id": "iai334",
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
-   "published": "2026-12-04T16:00:00.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1vrvmnu",
@@ -314,15 +341,6 @@
    "link": "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/",
    "summary": "Bitcoin is defining a technical battle zone. Buyers have shown up at $50,000, while sellers have leaned against the old November low at $55,081. Both sides now have levels to trade against, and the next directional…",
    "published": "2026-12-04T14:45:41.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "14r6cjr",
-   "title": "Nvidia shares tumble on a report they will delay 10-Q filing",
-   "link": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
-   "summary": "Nvidia shares are down 7% in pre-market trading after Semafor's Rohan Goswami reported, citing sources, that the company is expected to delay its 10-Q filing. The reason for the delay isn't known. The stock closed at…",
-   "published": "2026-12-04T14:20:55.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -503,15 +521,6 @@
    "link": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
    "summary": "Company said public pushback hadn’t hurt it, despite outrage over privacy infringement from advocacy groups A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and…",
    "published": "2026-12-02T22:24:38.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1ypypyv",
-   "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-   "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-   "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its…",
-   "published": "2026-12-02T20:01:10.000Z",
    "source": "The Guardian Business",
    "category": "economy"
   },
