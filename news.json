@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:08:51.943Z",
+ "updated": "2026-12-06T22:25:52.483Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,12 +12,57 @@
  },
  "items": [
   {
+   "id": "q4cmsz",
+   "title": "All 35 economists see the RBA holding at 4.85% this week, with two cuts expected in 2027",
+   "link": "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/",
+   "summary": "A hold is fully expected, so the Australian dollar's reaction will hinge on whether Bullock leans toward the softening labour market or the inflation overshoot. Policy is moving apart from the US: the Fed is widely…",
+   "published": "2026-12-06T21:55:45.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1ay3qs0",
+   "title": "US friendly fire downed F-16 near Hormuz as blockade forces disable another tanker",
+   "link": "https://investinglive.com/commodities/us-friendly-fire-downed-f-16-near-hormuz-as-blockade-forces-disable-another-tanker/",
+   "summary": "Both incidents add to the risk premium at a time when the market has been focused on recovering Gulf supply. A US strike on a blockade runner raises the chance of an Iranian response at sea. Repeated IRGC drone and…",
+   "published": "2026-12-06T21:42:02.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "g74hra",
+   "title": "Saudi Arabia cuts Asia oil prices for a third month: how its official pricing works",
+   "link": "https://investinglive.com/education/saudi-arabia-cuts-asia-oil-prices-for-a-third-month-how-its-official-pricing-works/",
+   "summary": "A cut this much smaller than expected suggests Riyadh is leaning on spot sales, not a deeper term-price discount, to defend market share. That gives crude a modest floor near term. Watch whether other Gulf producers…",
+   "published": "2026-12-06T21:28:13.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "kjnze1",
+   "title": "Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week",
+   "link": "https://investinglive.com/central-banks/trump-wants-a-giant-fed-rate-cut-but-markets-see-95-plus-odds-of-a-hike-this-week/",
+   "summary": "The post will do nothing to shift rate pricing, so this week's risk lies with the Fed and the data, not the White House. The (outside) risk is a 50 basis point hike rather than the 25 that is the base case, given that…",
+   "published": "2026-12-06T21:10:02.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
    "id": "1b9kld6",
    "title": "Business secretary warns against laws to slow AI development",
    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
    "published": "2026-12-06T14:43:37.000Z",
    "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "10vb18b",
+   "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more…",
+   "published": "2026-12-06T14:39:33.000Z",
+   "source": "The Guardian Business",
    "category": "economy"
   },
   {
@@ -136,6 +181,15 @@
    "published": "2026-12-05T14:23:00.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
+  },
+  {
+   "id": "z8kw8m",
+   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping…",
+   "published": "2026-12-05T12:00:26.000Z",
+   "source": "The Guardian Business",
+   "category": "economy"
   },
   {
    "id": "kx5yfy",
@@ -327,24 +381,6 @@
    "category": "forex"
   },
   {
-   "id": "1x7biql",
-   "title": "The USD moves lower after the weaker jobs report but not down enough to hurt the greenbacks bullish bias",
-   "link": "https://investinglive.com/technical-analysis/the-usd-moves-lower-after-the-weaker-jobs-report-but-down-enough-to-hurt-the-greenbacks-bullish-bias/",
-   "summary": "The US dollar fell sharply after the weaker-than-expected jobs report sent Treasury yields lower. The 2-year yield is down 8 basis points to 4.781%, and the 10-year yield is also down 8 basis points to 4.995%. The…",
-   "published": "2026-12-04T16:09:12.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "18s16zf",
-   "title": "Gold erases at $100 decline and turns positive after non-farm payrolls",
-   "link": "https://investinglive.com/commodities/gold-erases-at-100-decline-and-turns-positive-after-non-farm-payrolls/",
-   "summary": "Gold made an impressive comeback today following non-farm payrolls. It was trading down by $100 into the data but has completely turned around and is now $20 higher at $3753. it still has about $25 to go to get to…",
-   "published": "2026-12-04T16:08:28.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1vrvmnu",
    "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
    "link": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
@@ -352,24 +388,6 @@
    "published": "2026-12-04T15:37:27.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "rorwdd",
-   "title": "The Nasdaq Composite and Nasdaq 100 are pushing lower into support. What levels are key and why?",
-   "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-pushing-lower-into-support-what-levels-are-key-and-why/",
-   "summary": "Lower Treasury yields offer little relief for tech after a weaker-than-expected jobs report. The Nasdaq Composite and Nasdaq 100 are testing levels that will help define the bias and risk going forward. Both Nasdaq…",
-   "published": "2026-12-04T15:11:19.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1sdpcif",
-   "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
-   "link": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
-   "summary": "Details of the latest consumer sentiment report from the University of Michigan, for the month of December 2026: Final Oct was 51.0 Current conditions 50.8 vs 51.0 prior Expectations 58.8 vs 50.9 prior 1-year inflation…",
-   "published": "2026-12-04T15:00:25.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "uvdi6e",
@@ -516,15 +534,6 @@
    "category": "economy"
   },
   {
-   "id": "j68kta",
-   "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
-   "link": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
-   "summary": "Company said public pushback hadn’t hurt it, despite outrage over privacy infringement from advocacy groups A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and…",
-   "published": "2026-12-02T22:24:38.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
    "id": "j4a6sa",
    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
@@ -604,15 +613,6 @@
    "published": "2026-12-02T01:10:27.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "u3wuug",
-   "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-   "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-   "summary": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Go long and don’t bet your house: Warren…",
-   "published": "2026-12-02T00:06:02.000Z",
-   "source": "The Guardian Business",
-   "category": "economy"
   },
   {
    "id": "5riq2c",
