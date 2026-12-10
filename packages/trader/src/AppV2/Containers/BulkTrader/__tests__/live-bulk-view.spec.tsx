@@ -151,19 +151,77 @@ describe('Bulk Trader page', () => {
             expect(screen.getByTestId('dt_live_tick')).toHaveTextContent('100.94');
         });
 
-        it('shows the prediction only for the types that use one', async () => {
+        it('shows the digit picker only for the types that use a digit', async () => {
             renderPage();
             await ready();
-            expect(screen.queryByTestId('dt_live_barrier')).not.toBeInTheDocument();
+            expect(screen.queryByTestId('dt_live_picker')).not.toBeInTheDocument();
 
             fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'match_differ' } });
-            expect(screen.getByTestId('dt_live_barrier')).toHaveValue(5);
-            expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Differs');
-            expect(screen.getByTestId('dt_live_buy_1')).toHaveTextContent('Matches');
+            expect(screen.getAllByTestId(/^dt_live_pick_\d$/)).toHaveLength(10);
+            expect(screen.getByTestId('dt_live_pick_5')).toHaveAttribute('aria-pressed', 'true');
+            expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Differs 5');
+            expect(screen.getByTestId('dt_live_buy_1')).toHaveTextContent('Matches 5');
+            expect(screen.getByTestId('dt_live_odds_0')).toHaveTextContent('Chance to win 90%');
+            expect(screen.getByTestId('dt_live_odds_1')).toHaveTextContent('Chance to win 10%');
 
             fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
-            expect(screen.getByTestId('dt_live_barrier')).toHaveValue(4);
-            expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Over');
+            expect(screen.getByTestId('dt_live_pick_4')).toHaveAttribute('aria-pressed', 'true');
+            expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Over 4');
+            expect(screen.getByTestId('dt_live_buy_1')).toHaveTextContent('Under 4');
+        });
+
+        it('shows the fair odds of Even and Odd, which need no digit', async () => {
+            renderPage();
+            await ready();
+            expect(screen.getByTestId('dt_live_odds_0')).toHaveTextContent('Chance to win 50%');
+            expect(screen.getByTestId('dt_live_odds_1')).toHaveTextContent('Chance to win 50%');
+        });
+
+        it('sends the digit that was picked and updates the odds', async () => {
+            renderPage();
+            await ready();
+            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
+            fireEvent.click(screen.getByTestId('dt_live_pick_7'));
+            expect(screen.getByTestId('dt_live_pick_7')).toHaveAttribute('aria-pressed', 'true');
+            expect(screen.getByTestId('dt_live_pick_4')).toHaveAttribute('aria-pressed', 'false');
+            // Over 7 wins on 8 or 9, Under 7 on 0 to 6
+            expect(screen.getByTestId('dt_live_odds_0')).toHaveTextContent('Chance to win 20%');
+            expect(screen.getByTestId('dt_live_odds_1')).toHaveTextContent('Chance to win 70%');
+
+            fireEvent.click(screen.getByTestId('dt_live_buy_1'));
+            expect(mockPlace).toHaveBeenLastCalledWith(
+                expect.objectContaining({ contract_type: 'DIGITUNDER', barrier: 7 })
+            );
+        });
+
+        it('turns off the side that cannot take the picked digit and says why', async () => {
+            renderPage();
+            await ready();
+            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
+
+            fireEvent.click(screen.getByTestId('dt_live_pick_9'));
+            expect(screen.getByTestId('dt_live_buy_0')).toBeDisabled();
+            expect(screen.getByTestId('dt_live_buy_1')).toBeEnabled();
+            expect(screen.getByTestId('dt_live_digit_problem')).toHaveTextContent('Over works with the digits 0 to 8');
+
+            fireEvent.click(screen.getByTestId('dt_live_pick_0'));
+            expect(screen.getByTestId('dt_live_buy_0')).toBeEnabled();
+            expect(screen.getByTestId('dt_live_buy_1')).toBeDisabled();
+            expect(screen.getByTestId('dt_live_digit_problem')).toHaveTextContent('Under works with the digits 1 to 9');
+
+            fireEvent.click(screen.getByTestId('dt_live_pick_5'));
+            expect(screen.queryByTestId('dt_live_digit_problem')).not.toBeInTheDocument();
+        });
+
+        it('lets Matches and Differs take every digit', async () => {
+            renderPage();
+            await ready();
+            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'match_differ' } });
+            [0, 9].forEach(digit => {
+                fireEvent.click(screen.getByTestId(`dt_live_pick_${digit}`));
+                expect(screen.getByTestId('dt_live_buy_0')).toBeEnabled();
+                expect(screen.getByTestId('dt_live_buy_1')).toBeEnabled();
+            });
         });
 
         it('sends the order for the side that was pressed', async () => {
@@ -224,6 +282,38 @@ describe('Bulk Trader page', () => {
             renderPage();
             await ready();
             expect(screen.getByTestId('dt_live_buy_0')).toBeDisabled();
+        });
+
+        it('says why the buttons are off while contracts are placed or after a stop', async () => {
+            mockSnapshot = { ...EMPTY, placing: 1 };
+            const { unmount } = renderPage();
+            await ready();
+            expect(screen.getByTestId('dt_live_reason')).toHaveTextContent(/Placing your contracts/);
+            unmount();
+
+            mockSnapshot = { ...EMPTY, halted: true };
+            renderPage();
+            await ready();
+            expect(screen.getByTestId('dt_live_reason')).toHaveTextContent(/Resume trading/);
+        });
+
+        it('shows on the main screen why the newest contract was not placed', async () => {
+            mockSnapshot = {
+                ...EMPTY,
+                transactions: [transaction({ id: 1, status: 'failed', profit: undefined, buy_price: undefined })],
+                journal: [
+                    {
+                        time: 1_700_000_000_000,
+                        level: 'error',
+                        message: 'Differs 5: Trading is not offered for this duration.',
+                    },
+                ],
+            };
+            renderPage();
+            await ready();
+            expect(screen.getByTestId('dt_live_failure')).toHaveTextContent(
+                'The last contract was not placed: Differs 5: Trading is not offered for this duration.'
+            );
         });
 
         it('does not let a real-money account trade', async () => {

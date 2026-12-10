@@ -88,6 +88,31 @@ export const sideWins = (contract_type: TContractType, digit: number, barrier: n
     }
 };
 
+/**
+ * The odds a contract has before any tick is seen, as a percentage. The last digit is equally likely to be any of 0 to 9,
+ * so each digit that wins is worth 10 points: Even or Odd 50, Matches 10, Differs 90, Over 7 is 20 (8 or 9), Under 3 is 30
+ * (0, 1 or 2). This is the true chance of winning, and the payout is set from it.
+ */
+export const baselineChance = (contract_type: TContractType, barrier: number): number =>
+    Array.from({ length: 10 }, (_, digit) => digit).filter(digit => sideWins(contract_type, digit, barrier)).length *
+    10;
+
+/** What is wrong with the chosen digit for this contract, or `null` when it is accepted (or none is needed). */
+export const digitProblem = (contract_type: TContractType, barrier: number): string | null => {
+    const rule = getContractRule(contract_type);
+    if (!rule.needs_barrier) return null;
+    const [low, high] = rule.barrier_range;
+    if (Number.isInteger(barrier) && barrier >= low && barrier <= high) return null;
+    const side = getModes()
+        .flatMap(item => item.sides)
+        .find(item => item.contract_type === contract_type);
+    return localize('{{contract}} works with the digits {{low}} to {{high}}. Choose another digit.', {
+        contract: side?.label ?? '',
+        low,
+        high,
+    });
+};
+
 /** Share (0 to 100) of each digit 0 to 9 among the digits. All zeros when there are none. */
 export const digitPercentages = (digits: number[]): number[] => {
     const counts = Array.from({ length: 10 }, () => 0);
