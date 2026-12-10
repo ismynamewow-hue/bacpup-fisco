@@ -1,0 +1,607 @@
+// The live Bulk Trader: digit circles, results strip, two action buttons and the Summary / Transactions / Journal panel.
+// Cards, fields and colours come from the shared stake-tools look; this file adds only what is specific to this page.
+.live-bulk {
+    --live-first: #23807c;
+    --live-first-dark: #1b6663;
+    --live-second: #d62631;
+    --live-second-dark: #b01d27;
+    --live-ring-most: #1fb89f;
+    --live-ring-second: #2f5bff;
+    --live-ring-least: #ec3f3f;
+    --live-current: #1b1b4b;
+    --live-line: var(--color-border-normal, #ced2d9);
+
+    max-width: 120rem;
+    margin: 0 auto;
+    color: var(--color-text-primary);
+
+    &__banner {
+        margin: 0 0 1.6rem;
+        padding: 1.2rem 1.6rem;
+        border-radius: 0.8rem;
+        background-color: rgba(255, 173, 58, 0.18);
+        font-size: 1.4rem;
+        font-weight: 600;
+    }
+
+    &__layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 40rem;
+        gap: 2.4rem;
+        align-items: start;
+
+        @media (max-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__trade,
+    &__panel {
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+        min-width: 0;
+        padding: 2.4rem;
+        border-radius: 1.6rem;
+        background-color: var(--color-surface-card, var(--brand-white));
+        box-shadow: 0 0.2rem 1.2rem rgba(0, 0, 0, 0.06);
+
+        @media (max-width: 480px) {
+            padding: 1.6rem;
+        }
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.6rem;
+
+        @media (max-width: 480px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__row {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.6rem;
+
+        @media (max-width: 480px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__caption {
+        font-size: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        opacity: 0.7;
+    }
+
+    &__note {
+        margin: 0;
+        font-size: 1.2rem;
+        line-height: 1.5;
+        opacity: 0.7;
+    }
+
+    &__risk {
+        margin: 0;
+        padding: 1rem 1.2rem;
+        border-radius: 0.8rem;
+        background-color: rgba(236, 63, 63, 0.08);
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+
+    &__message {
+        margin: 0;
+        font-size: 1.4rem;
+        font-weight: 600;
+        text-align: center;
+        opacity: 0.8;
+    }
+
+    &__link {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: var(--brand-primary);
+        font: inherit;
+        font-weight: 700;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    /* ------------------------------ current tick ------------------------------ */
+
+    &__tick {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.4rem;
+    }
+
+    &__tick-value {
+        font-size: 4.8rem;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+
+        &--up {
+            color: var(--live-first);
+        }
+
+        &--down {
+            color: var(--live-second);
+        }
+    }
+
+    /* ------------------------------ digit circles ------------------------------ */
+
+    &__digits {
+        display: grid;
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        gap: 0.8rem;
+        margin: 0;
+        padding: 0 0 1.6rem;
+        list-style: none;
+
+        @media (max-width: 768px) {
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            row-gap: 2rem;
+        }
+    }
+
+    &__digit {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        aspect-ratio: 1;
+        width: 100%;
+        max-width: 7.2rem;
+        margin: 0 auto;
+        border: 0.3rem solid var(--live-line);
+        border-radius: 50%;
+        background-color: var(--color-surface-card, var(--brand-white));
+        box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.08);
+        line-height: 1.15;
+
+        &--most {
+            border-color: var(--live-ring-most);
+        }
+
+        &--second {
+            border-color: var(--live-ring-second);
+        }
+
+        &--least {
+            border-color: var(--live-ring-least);
+        }
+
+        &--current {
+            border-color: var(--live-current);
+            background-color: var(--live-current);
+            color: #fff;
+        }
+    }
+
+    &__digit-number {
+        font-size: 1.8rem;
+        font-weight: 800;
+    }
+
+    &__digit-share {
+        font-size: 1rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__marker {
+        position: absolute;
+        bottom: -1.4rem;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-left: 0.6rem solid transparent;
+        border-right: 0.6rem solid transparent;
+        border-bottom: 0.9rem solid var(--live-second);
+        transform: translateX(-50%);
+    }
+
+    /* ------------------------------ latest results ------------------------------ */
+
+    &__strip {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        min-height: 3.6rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__chip {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.6rem;
+        height: 3.6rem;
+        border-radius: 0.6rem;
+        color: #fff;
+        font-size: 1.6rem;
+        font-weight: 800;
+
+        &--first {
+            background-color: var(--live-first);
+        }
+
+        &--second {
+            background-color: var(--live-second);
+        }
+
+        &--neutral {
+            background-color: #6b7280;
+        }
+    }
+
+    /* ------------------------------ stake and actions ------------------------------ */
+
+    &__total {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.4rem;
+    }
+
+    &__total-value {
+        color: var(--live-second);
+        font-size: 3.6rem;
+        font-weight: 800;
+    }
+
+    &__actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.6rem;
+    }
+
+    &__action {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        padding: 0;
+        border: 0;
+        border-radius: 0.8rem;
+        color: #fff;
+        font: inherit;
+        cursor: pointer;
+
+        &--first {
+            background-color: var(--live-first);
+        }
+
+        &--second {
+            background-color: var(--live-second);
+        }
+
+        &:focus-visible {
+            outline: 0.3rem solid var(--brand-primary);
+            outline-offset: 0.2rem;
+        }
+
+        &:disabled {
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+    }
+
+    &__action-label {
+        padding: 2rem 1rem 1.6rem;
+        font-size: 1.8rem;
+        font-weight: 800;
+        text-align: center;
+    }
+
+    &__action-share {
+        padding: 1.4rem 1rem;
+        font-size: 1.8rem;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+        text-align: center;
+    }
+
+    &__action--first &__action-share {
+        background-color: var(--live-first-dark);
+    }
+
+    &__action--second &__action-share {
+        background-color: var(--live-second-dark);
+    }
+
+    /* ------------------------------ side panel ------------------------------ */
+
+    &__tabs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        border-bottom: 1px solid var(--live-line);
+    }
+
+    &__tab {
+        padding: 1.2rem 0.8rem;
+        border: 0;
+        border-bottom: 0.3rem solid transparent;
+        background: none;
+        color: inherit;
+        font: inherit;
+        font-size: 1.5rem;
+        font-weight: 700;
+        cursor: pointer;
+
+        &--active {
+            border-bottom-color: var(--live-first);
+            color: var(--live-first);
+        }
+
+        &:focus-visible {
+            outline: 0.2rem solid var(--brand-primary);
+            outline-offset: -0.2rem;
+        }
+    }
+
+    &__panel-body {
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+        min-width: 0;
+    }
+
+    &__toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    &__button {
+        padding: 1rem 1.6rem;
+        border: 1px solid var(--live-line);
+        border-radius: 0.8rem;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-size: 1.4rem;
+        font-weight: 700;
+        cursor: pointer;
+
+        &[aria-pressed='true'] {
+            border-color: var(--live-first);
+            color: var(--live-first);
+        }
+
+        &--primary {
+            border-color: var(--live-first);
+            background-color: var(--live-first);
+            color: #fff;
+        }
+
+        &--danger {
+            border-color: var(--live-second);
+            color: var(--live-second);
+        }
+
+        &:focus-visible {
+            outline: 0.3rem solid var(--brand-primary);
+            outline-offset: 0.2rem;
+        }
+
+        &:disabled {
+            cursor: not-allowed;
+            opacity: 0.45;
+        }
+    }
+
+    &__table-wrap {
+        max-height: 36rem;
+        overflow: auto;
+        border: 1px solid var(--live-line);
+        border-radius: 0.8rem;
+    }
+
+    &__table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 1.3rem;
+
+        th {
+            position: sticky;
+            top: 0;
+            padding: 1rem;
+            background-color: var(--color-surface-card, var(--brand-white));
+            border-bottom: 1px solid var(--live-line);
+            font-weight: 700;
+            text-align: left;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--live-line);
+            vertical-align: top;
+            font-variant-numeric: tabular-nums;
+        }
+
+        tr:last-child td {
+            border-bottom: 0;
+        }
+    }
+
+    &__row-label,
+    &__spot,
+    &__price,
+    &__profit,
+    &__detail {
+        display: block;
+    }
+
+    &__row-label {
+        font-weight: 700;
+    }
+
+    &__detail {
+        margin-top: 0.4rem;
+        font-size: 1.1rem;
+        opacity: 0.7;
+        word-break: break-word;
+    }
+
+    &__pill {
+        display: inline-block;
+        margin-top: 0.4rem;
+        padding: 0.2rem 0.8rem;
+        border-radius: 99rem;
+        background-color: rgba(107, 114, 128, 0.18);
+        font-size: 1.1rem;
+        font-weight: 700;
+
+        &--won {
+            background-color: rgba(35, 128, 124, 0.18);
+            color: var(--live-first);
+        }
+
+        &--lost,
+        &--failed {
+            background-color: rgba(214, 38, 49, 0.14);
+            color: var(--live-second);
+        }
+    }
+
+    &__dot {
+        display: inline-block;
+        width: 0.9rem;
+        height: 0.9rem;
+        margin-right: 0.6rem;
+        border: 0.2rem solid #6b7280;
+        border-radius: 50%;
+
+        &--entry {
+            border-color: var(--live-second);
+        }
+    }
+
+    &__profit {
+        font-weight: 700;
+
+        &--up {
+            color: var(--live-first);
+        }
+
+        &--down {
+            color: var(--live-second);
+        }
+    }
+
+    &__totals {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.2rem;
+        margin: 0;
+        padding: 1.6rem;
+        border-radius: 0.8rem;
+        background-color: rgba(107, 114, 128, 0.1);
+        text-align: center;
+
+        dt {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        dd {
+            margin: 0.4rem 0 0;
+            font-size: 1.4rem;
+            font-variant-numeric: tabular-nums;
+            word-break: break-word;
+        }
+
+        @media (max-width: 480px) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    &__empty {
+        margin: 0;
+        padding: 1.6rem;
+        font-size: 1.3rem;
+        opacity: 0.7;
+        text-align: center;
+    }
+
+    &__log {
+        max-height: 40rem;
+        margin: 0;
+        padding: 0;
+        overflow: auto;
+        list-style: none;
+    }
+
+    &__log-item {
+        padding: 0.8rem 0;
+        border-bottom: 1px solid var(--live-line);
+        font-size: 1.3rem;
+        line-height: 1.4;
+        word-break: break-word;
+
+        time {
+            margin-right: 0.6rem;
+            font-variant-numeric: tabular-nums;
+            opacity: 0.6;
+        }
+
+        &--success {
+            color: var(--live-first);
+        }
+
+        &--warn {
+            color: #a15c00;
+        }
+
+        &--error {
+            color: var(--live-second);
+        }
+    }
+}
+
+// The switch between the live trader and the simulator, above whichever page is showing.
+.live-bulk-page {
+    &__modes {
+        display: flex;
+        justify-content: center;
+        gap: 0.8rem;
+        padding: 1.6rem 2.4rem 0;
+        background-color: var(--color-surface-section);
+    }
+
+    &__mode {
+        padding: 1rem 2rem;
+        border: 1px solid var(--color-border-normal, #ced2d9);
+        border-radius: 99rem;
+        background: transparent;
+        color: var(--color-text-primary);
+        font: inherit;
+        font-size: 1.4rem;
+        font-weight: 700;
+        cursor: pointer;
+
+        &--active {
+            border-color: #23807c;
+            background-color: #23807c;
+            color: #fff;
+        }
+
+        &:focus-visible {
+            outline: 0.3rem solid var(--brand-primary);
+            outline-offset: 0.2rem;
+        }
+    }
+}

@@ -18,6 +18,7 @@ import {
 } from '../StakeTools/stake-tools-ui';
 
 import { errorMessage, fetchQuote, fetchTicks, MAX_TICKS } from './bulk-api';
+import { MARKETS } from './bulk-markets';
 import BulkResults, { TOutcome } from './bulk-results';
 import {
     getContractRule,
@@ -27,19 +28,6 @@ import {
     TContractType,
     TEntryRule,
 } from './bulk-utils';
-
-const MARKETS: [string, string][] = [
-    ['Volatility 10 Index', 'R_10'],
-    ['Volatility 25 Index', 'R_25'],
-    ['Volatility 50 Index', 'R_50'],
-    ['Volatility 75 Index', 'R_75'],
-    ['Volatility 100 Index', 'R_100'],
-    ['Volatility 10 (1s) Index', '1HZ10V'],
-    ['Volatility 25 (1s) Index', '1HZ25V'],
-    ['Volatility 50 (1s) Index', '1HZ50V'],
-    ['Volatility 75 (1s) Index', '1HZ75V'],
-    ['Volatility 100 (1s) Index', '1HZ100V'],
-];
 
 const TICK_COUNTS = ['300', '1000', '2500', String(MAX_TICKS)];
 const MAX_BULK_SIZE = 100;

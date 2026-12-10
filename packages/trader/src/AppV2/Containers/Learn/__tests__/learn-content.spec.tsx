@@ -33,7 +33,8 @@ describe('learn content', () => {
     it('only links to pages that exist', () => {
         const known = Object.values(routes);
         lessons.forEach(lesson => {
-            if (lesson.try_it) expect(known).toContain(lesson.try_it.path);
+            // a link may carry a query such as ?mode=simulator; the page itself must exist
+            if (lesson.try_it) expect(known).toContain(lesson.try_it.path.split('?')[0]);
         });
         expect(lessons.filter(lesson => lesson.try_it).length).toBeGreaterThan(5);
     });

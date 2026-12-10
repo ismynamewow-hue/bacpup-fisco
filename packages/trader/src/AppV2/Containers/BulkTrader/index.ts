@@ -1,1 +1,1 @@
-export { default } from './bulk-trader';
+export { default } from './bulk-page';
