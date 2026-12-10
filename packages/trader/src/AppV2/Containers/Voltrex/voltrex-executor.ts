@@ -48,6 +48,25 @@ const errorText = (response: TApiResponse | undefined) =>
 
 const spot = (value: unknown) => (value === undefined || value === null ? '' : String(value));
 
+// the server does not name these the same way in every reply, so each known name is tried, formatted ones first
+const entrySpot = (contract: Record<string, unknown>) =>
+    spot(
+        contract.entry_tick_display_value ??
+            contract.entry_spot_display_value ??
+            contract.entry_spot ??
+            contract.entry_tick
+    );
+
+const exitSpot = (contract: Record<string, unknown>) =>
+    spot(
+        contract.exit_tick_display_value ??
+            contract.exit_spot_display_value ??
+            contract.exit_spot ??
+            contract.exit_tick ??
+            contract.sell_spot_display_value ??
+            contract.sell_spot
+    );
+
 export class ContractExecutor {
     private proposal_sub: TSubscription | null = null;
     private contract_sub: TSubscription | null = null;
@@ -247,8 +266,8 @@ export class ContractExecutor {
             this.end({
                 kind: 'closed',
                 profit: Math.round(this.last_profit * 100) / 100,
-                entry_spot: spot(contract.entry_tick_display_value ?? contract.entry_spot_display_value),
-                exit_spot: spot(contract.exit_tick_display_value ?? contract.exit_spot_display_value),
+                entry_spot: entrySpot(contract),
+                exit_spot: exitSpot(contract),
                 contract_id: this.contract_id as number,
             });
             return;
@@ -256,7 +275,7 @@ export class ContractExecutor {
         this.options.onProgress?.({
             profit: this.last_profit,
             bid_price: Number(contract.bid_price ?? 0),
-            entry_spot: spot(contract.entry_tick_display_value ?? contract.entry_spot_display_value),
+            entry_spot: entrySpot(contract),
         });
     }
 

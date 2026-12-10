@@ -128,6 +128,19 @@ describe('LiveBulkTrader', () => {
         expect(last().journal.some(entry => entry.level === 'success')).toBe(true);
     });
 
+    it('shows the entry spot while open, and keeps the last digit of both spots', async () => {
+        const { trader, executors, last } = setup();
+        trader.place({ ...order, count: 1, pip_size: 2 });
+        await flush();
+        bought(executors[0], 111);
+
+        executors[0].options.onProgress?.({ profit: 0, bid_price: 0.5, entry_spot: '509.3' });
+        expect(last().transactions[0]).toMatchObject({ status: 'open', entry_spot: '509.30' });
+
+        executors[0].options.onEnd({ kind: 'closed', profit: 0.4, entry_spot: '', exit_spot: '510', contract_id: 111 });
+        expect(last().transactions[0]).toMatchObject({ entry_spot: '509.30', exit_spot: '510.00' });
+    });
+
     it('lists the newest contract first', async () => {
         const { trader, last } = setup();
         trader.place({ ...order, count: 3 });

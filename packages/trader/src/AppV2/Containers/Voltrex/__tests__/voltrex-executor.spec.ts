@@ -76,6 +76,15 @@ describe('ContractExecutor', () => {
         ]);
     });
 
+    it('reads the spots when the server sends them as entry_spot and exit_spot', async () => {
+        const t = setup();
+        t.executor.start();
+        t.proposal(quote());
+        await flush();
+        t.contract(open({ is_sold: 1, profit: 0.9, entry_spot: 509.32, exit_spot: 509.41 }));
+        expect(t.ends[0]).toMatchObject({ entry_spot: '509.32', exit_spot: '509.41' });
+    });
+
     it('reports a loss as a negative profit', async () => {
         const t = setup();
         t.executor.start();

@@ -34,6 +34,8 @@ export type TLiveOrder = {
     stake: number;
     /** How many contracts this click buys. */
     count: number;
+    /** Decimals the market quotes, so a spot ending in 0 keeps its last digit. */
+    pip_size?: number;
 };
 
 export type TJournalEntry = { time: number; level: TLevel; message: string };
@@ -66,6 +68,9 @@ export type TPlaceResult = { ok: true; count: number } | { ok: false; reason: st
 
 const MAX_ROWS_KEPT = 300;
 const MAX_JOURNAL_KEPT = 200;
+
+const formatSpot = (value: string, pip_size?: number) =>
+    value && pip_size !== undefined && Number.isFinite(Number(value)) ? Number(value).toFixed(pip_size) : value;
 
 export class LiveBulkTrader {
     private transactions: TLiveTransaction[] = [];
@@ -228,7 +233,8 @@ export class LiveBulkTrader {
                 this.emit();
             },
             onBought: info => this.onBought(row.id, info),
-            onEnd: end => this.onEnd(row.id, end),
+            onEnd: end => this.onEnd(row.id, end, order.pip_size),
+            onProgress: info => this.onProgress(row.id, info.entry_spot, order.pip_size),
         };
         const executor = createExecutor ? createExecutor(executor_options) : new ContractExecutor(executor_options);
         this.executors.set(row.id, executor);
@@ -250,7 +256,15 @@ export class LiveBulkTrader {
         this.emit();
     }
 
-    private onEnd(id: number, end: TExecutorEnd) {
+    /** Shows the entry spot as soon as the contract has one, without waiting for it to end. */
+    private onProgress(id: number, entry_spot: string, pip_size?: number) {
+        const formatted = formatSpot(entry_spot, pip_size);
+        if (!formatted || this.find(id)?.entry_spot === formatted) return;
+        this.update(id, { entry_spot: formatted });
+        this.emit();
+    }
+
+    private onEnd(id: number, end: TExecutorEnd, pip_size?: number) {
         this.executors.delete(id);
         const row = this.find(id);
         if (!row) return;
@@ -259,8 +273,9 @@ export class LiveBulkTrader {
             this.update(id, {
                 status: profit > 0 ? 'won' : 'lost',
                 profit,
-                entry_spot: end.entry_spot,
-                exit_spot: end.exit_spot,
+                // a closing reply without an entry spot must not wipe the one already shown
+                entry_spot: formatSpot(end.entry_spot, pip_size) || row.entry_spot,
+                exit_spot: formatSpot(end.exit_spot, pip_size),
                 contract_id: end.contract_id,
             });
             this.write(
