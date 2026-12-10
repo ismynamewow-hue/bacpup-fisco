@@ -48,15 +48,7 @@ const BulkPage = () => {
             </div>
 
             {mode === 'live' ? (
-                <main className='stake-tool' data-testid='dt_bulk_live'>
-                    <section className='stake-tool__header'>
-                        <h1 className='stake-tool__title'>{localize('Bulk Trader')}</h1>
-                        <p className='stake-tool__subtitle'>
-                            {localize(
-                                'Place several Even/Odd, Over/Under or Matches/Differs contracts at once on your demo account and follow every result. These are real demo contracts, so the results are whatever the market gives.'
-                            )}
-                        </p>
-                    </section>
+                <main className='stake-tool' aria-label={localize('Bulk Trader')} data-testid='dt_bulk_live'>
                     <LiveBulkView />
                 </main>
             ) : (

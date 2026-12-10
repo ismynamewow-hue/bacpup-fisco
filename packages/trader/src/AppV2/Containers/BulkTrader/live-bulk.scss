@@ -231,6 +231,11 @@
         font-weight: 800;
         cursor: pointer;
 
+        // "Matches/Differs" has to fit a third of a phone screen
+        @media (max-width: 480px) {
+            font-size: 1.2rem;
+        }
+
         &--active {
             border-color: var(--live-first);
             background-color: var(--live-first);
@@ -674,6 +679,11 @@
 
 // The switch between the live trader and the simulator, above whichever page is showing.
 .live-bulk-page {
+    // no heading on the live trader, so it starts close under the mode buttons
+    [data-testid='dt_bulk_live'] {
+        padding-top: 1.6rem;
+    }
+
     &__modes {
         display: flex;
         justify-content: center;
