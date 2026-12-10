@@ -238,6 +238,7 @@ describe('Bulk Trader page', () => {
                 duration: 1,
                 stake: 0.5,
                 count: 1,
+                pip_size: 2,
             });
             expect(screen.getByTestId('dt_live_message')).toHaveTextContent('Placing 1 x Even.');
 

@@ -166,6 +166,7 @@ const LiveBulkView = observer(() => {
             duration: toNumber(duration),
             stake: stake_value,
             count: count_value,
+            pip_size: ticks.pip_size,
         });
         setMessage(
             result.ok
