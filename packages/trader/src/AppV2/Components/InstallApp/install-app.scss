@@ -1,0 +1,58 @@
+.install-app {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.6rem;
+    background: rgba(0, 0, 0, 0.55);
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        width: min(38rem, 100%);
+        padding: 2.4rem;
+        border-radius: 1.6rem;
+        background: var(--color-surface-primary);
+        color: var(--color-text-primary);
+        font-size: 1.4rem;
+        line-height: 1.5;
+
+        h2,
+        p {
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        button {
+            height: 4.4rem;
+            border: 0;
+            border-radius: 0.8rem;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    }
+
+    &__steps {
+        padding: 1.2rem;
+        border-radius: 0.8rem;
+        background: var(--color-surface-section);
+    }
+
+    &__primary {
+        background: var(--brand-primary);
+        color: #fff;
+    }
+
+    &__close {
+        background: var(--color-surface-section);
+        color: inherit;
+    }
+}

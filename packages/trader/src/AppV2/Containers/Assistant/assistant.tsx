@@ -2,9 +2,11 @@ import React from 'react';
 import { useHistory, useLocation } from 'react-router-dom';
 import classNames from 'classnames';
 
-import { getBrandName, redirectToLogin } from '@deriv/shared';
+import { buildWhatsAppLink, getBrandName, getWhatsAppConfig, redirectToLogin } from '@deriv/shared';
 import { observer, useStore } from '@deriv/stores';
 import { localize } from '@deriv-com/translations';
+
+import { openInstallDialog } from 'AppV2/Components/InstallApp';
 
 import { getAssistantReply, SUGGESTED_QUESTIONS, TAssistantAction } from './assistant-knowledge';
 
@@ -24,6 +26,8 @@ const Assistant = observer(() => {
     const next_id = React.useRef(1);
     const input_ref = React.useRef<HTMLInputElement>(null);
     const list_ref = React.useRef<HTMLDivElement>(null);
+
+    const [whatsapp_number] = getWhatsAppConfig().numbers;
 
     const ctx = { is_logged_in: !!is_logged_in, is_virtual: !!is_virtual, pathname: location.pathname };
 
@@ -50,6 +54,11 @@ const Assistant = observer(() => {
     const runAction = (action: TAssistantAction) => {
         if (action.login) {
             redirectToLogin();
+            return;
+        }
+        if (action.install) {
+            openInstallDialog();
+            setIsOpen(false);
             return;
         }
         if (action.path) {
@@ -101,11 +110,26 @@ const Assistant = observer(() => {
                                 <p>{message.text}</p>
                                 {!!message.actions?.length && (
                                     <div className='assistant__actions'>
-                                        {message.actions.map(action => (
-                                            <button key={action.label} type='button' onClick={() => runAction(action)}>
-                                                {action.label}
-                                            </button>
-                                        ))}
+                                        {message.actions.map(action =>
+                                            action.href ? (
+                                                <a
+                                                    key={action.label}
+                                                    href={action.href}
+                                                    target='_blank'
+                                                    rel='noopener noreferrer'
+                                                >
+                                                    {action.label}
+                                                </a>
+                                            ) : (
+                                                <button
+                                                    key={action.label}
+                                                    type='button'
+                                                    onClick={() => runAction(action)}
+                                                >
+                                                    {action.label}
+                                                </button>
+                                            )
+                                        )}
                                     </div>
                                 )}
                             </div>
@@ -142,19 +166,45 @@ const Assistant = observer(() => {
                 </section>
             )}
 
-            <button
-                type='button'
-                className={classNames('assistant__launcher', { 'assistant__launcher--open': is_open })}
-                aria-expanded={is_open}
-                aria-label={is_open ? localize('Close guide') : localize('Open site guide')}
-                data-testid='dt_assistant_launcher'
-                onClick={() => (is_open ? setIsOpen(false) : open())}
-            >
-                <svg width='22' height='22' viewBox='0 0 24 24' fill='none' aria-hidden='true'>
-                    <path d='M4 5h16v11H9l-5 4V5z' stroke='currentColor' strokeWidth='2' strokeLinejoin='round' />
-                </svg>
-                <span>{localize('Help')}</span>
-            </button>
+            <div className='assistant__buttons'>
+                {whatsapp_number && (
+                    <a
+                        className='assistant__whatsapp'
+                        href={buildWhatsAppLink(whatsapp_number)}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        aria-label={localize('Chat with us on WhatsApp')}
+                        title={localize('Chat with us on WhatsApp')}
+                        data-testid='dt_assistant_whatsapp'
+                    >
+                        <svg width='24' height='24' viewBox='0 0 24 24' fill='none' aria-hidden='true'>
+                            <path
+                                d='M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.3A9 9 0 1 0 12 3z'
+                                stroke='currentColor'
+                                strokeWidth='1.8'
+                                strokeLinejoin='round'
+                            />
+                            <path
+                                d='M8.8 8.2c.3-.5 1-.5 1.2 0l.8 1.8-.7.9c.7 1.4 1.8 2.4 3.2 3l.8-.8 1.8.9c.2 1-.8 1.9-1.8 1.8-3.3-.4-6-3.3-6-6 0-.7.3-1.2.7-1.6z'
+                                fill='currentColor'
+                            />
+                        </svg>
+                    </a>
+                )}
+                <button
+                    type='button'
+                    className={classNames('assistant__launcher', { 'assistant__launcher--open': is_open })}
+                    aria-expanded={is_open}
+                    aria-label={is_open ? localize('Close guide') : localize('Open site guide')}
+                    data-testid='dt_assistant_launcher'
+                    onClick={() => (is_open ? setIsOpen(false) : open())}
+                >
+                    <svg width='22' height='22' viewBox='0 0 24 24' fill='none' aria-hidden='true'>
+                        <path d='M4 5h16v11H9l-5 4V5z' stroke='currentColor' strokeWidth='2' strokeLinejoin='round' />
+                    </svg>
+                    <span>{localize('Help')}</span>
+                </button>
+            </div>
         </div>
     );
 });

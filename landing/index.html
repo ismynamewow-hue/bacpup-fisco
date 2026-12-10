@@ -160,6 +160,7 @@
                 color: var(--blue);
             }
             .btn-sm {
+                white-space: nowrap;
                 min-height: 2.5rem;
                 padding: 0 1.1rem;
                 font-size: 0.95rem;
@@ -170,14 +171,14 @@
                 position: sticky;
                 top: 0;
                 z-index: 50;
-                background: rgba(11, 18, 32, 0.92);
-                backdrop-filter: blur(10px);
-                border-bottom: 1px solid var(--line-on-ink);
+                background: linear-gradient(100deg, #0b1220 0%, #152452 55%, #0b3d4a 100%);
+                border-bottom: 3px solid transparent;
+                border-image: linear-gradient(90deg, var(--blue), var(--teal)) 1;
             }
             .nav-inner {
                 display: flex;
                 align-items: center;
-                gap: 2rem;
+                gap: 1rem;
                 min-height: 4.25rem;
             }
             .nav-logo {
@@ -191,8 +192,8 @@
             }
             .nav-links {
                 display: flex;
-                gap: 1.75rem;
-                margin: 0 auto 0 1rem;
+                gap: 0.25rem;
+                margin: 0 auto 0 0;
                 padding: 0;
                 list-style: none;
             }
@@ -202,8 +203,15 @@
                 font-weight: 500;
                 font-size: 0.97rem;
             }
+            .nav-links a {
+                padding: 0.45rem 0.55rem;
+                white-space: nowrap;
+                border-radius: 999px;
+                transition: background-color 0.15s;
+            }
             .nav-links a:hover {
                 color: var(--white);
+                background: rgba(255, 255, 255, 0.12);
             }
             .nav-actions {
                 display: flex;
@@ -241,7 +249,7 @@
                 top: 6px;
             }
 
-            @media (max-width: 960px) {
+            @media (max-width: 1180px) {
                 .nav-toggle {
                     display: block;
                 }
@@ -820,6 +828,161 @@
                     grid-column: 1 / -1;
                 }
             }
+
+            /* ---------- Install, WhatsApp and the help chat ---------- */
+            .btn-install {
+                background: var(--teal);
+                color: #05231f;
+            }
+            .btn-install:hover {
+                background: #2fd6bf;
+            }
+            .dock {
+                position: fixed;
+                right: max(1rem, env(safe-area-inset-right));
+                bottom: max(1rem, env(safe-area-inset-bottom));
+                z-index: 60;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-end;
+                gap: 0.75rem;
+            }
+            .dock-buttons {
+                display: flex;
+                gap: 0.6rem;
+            }
+            .dock-wa,
+            .dock-chat {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                height: 3rem;
+                padding: 0 1.2rem;
+                border: 0;
+                border-radius: 999px;
+                font: 600 0.95rem/1 var(--body);
+                color: var(--white);
+                text-decoration: none;
+                cursor: pointer;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            }
+            .dock-wa {
+                background: #128c4b;
+            }
+            .dock-chat {
+                background: var(--blue);
+            }
+            .chat {
+                width: min(22rem, calc(100vw - 2rem));
+                max-height: min(32rem, calc(100vh - 7rem));
+                display: flex;
+                flex-direction: column;
+                overflow: hidden;
+                background: var(--white);
+                color: var(--text);
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+                font-size: 0.95rem;
+                line-height: 1.45;
+            }
+            .chat[hidden] {
+                display: none;
+            }
+            .chat-head {
+                display: flex;
+                justify-content: space-between;
+                gap: 1rem;
+                padding: 0.8rem 1rem;
+                background: linear-gradient(120deg, #0b1220, #1d3a8a);
+                color: var(--white);
+            }
+            .chat-head small {
+                display: block;
+                opacity: 0.75;
+            }
+            .chat-head button {
+                background: none;
+                border: 0;
+                color: inherit;
+                font-size: 1.6rem;
+                cursor: pointer;
+            }
+            .chat-log {
+                flex: 1;
+                min-height: 8rem;
+                overflow-y: auto;
+                padding: 0.8rem;
+                display: flex;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .chat-log p {
+                max-width: 90%;
+                padding: 0.55rem 0.8rem;
+                border-radius: 12px;
+                background: var(--paper);
+            }
+            .chat-log p.me {
+                align-self: flex-end;
+                background: var(--blue);
+                color: var(--white);
+            }
+            .chat-log a {
+                display: inline-block;
+                margin: 0.4rem 0.6rem 0 0;
+                color: var(--blue);
+                font-weight: 600;
+            }
+            .chat-chips {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.4rem;
+                padding: 0.6rem 0.8rem;
+                border-top: 1px solid var(--line);
+            }
+            .chat-chips button {
+                padding: 0.35rem 0.7rem;
+                border: 1px solid var(--line);
+                border-radius: 999px;
+                background: var(--paper);
+                color: inherit;
+                font: 500 0.85rem var(--body);
+                cursor: pointer;
+            }
+            .chat-form {
+                display: flex;
+                gap: 0.5rem;
+                padding: 0 0.8rem 0.8rem;
+            }
+            .chat-form input {
+                flex: 1;
+                min-width: 0;
+                padding: 0.6rem 0.8rem;
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                font: 1rem var(--body);
+            }
+            .chat-form button {
+                padding: 0 1rem;
+                border: 0;
+                border-radius: 10px;
+                background: var(--blue);
+                color: var(--white);
+                font: 600 0.95rem var(--body);
+                cursor: pointer;
+            }
+            .footer {
+                padding-bottom: 6rem;
+            }
+            .footer-top {
+                grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+            }
+            @media (max-width: 720px) {
+                .footer-top {
+                    grid-template-columns: 1fr 1fr;
+                }
+            }
         </style>
     </head>
     <body>
@@ -849,6 +1012,7 @@
                     <li><a data-link="help" href="#">Help Centre</a></li>
                 </ul>
                 <div class="nav-actions">
+                    <a class="btn btn-install btn-sm" href="app/?action=install">Install App</a>
                     <a class="btn btn-ghost-ink btn-sm" data-link="login" href="app/">Log In</a>
                     <a class="btn btn-primary btn-sm" data-link="signup" href="app/">Create Account</a>
                 </div>
@@ -1119,6 +1283,25 @@
                             <li><a data-link="help" href="#">Help Centre</a></li>
                         </ul>
                     </nav>
+                    <nav aria-label="Contact">
+                        <h3>Contact</h3>
+                        <ul>
+                            <li>
+                                <a href="https://wa.me/254734042807" target="_blank" rel="noopener noreferrer"
+                                    >WhatsApp +254 734 042807</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G?s=sw&amp;p=i&amp;iam=2"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >Join our WhatsApp group</a
+                                >
+                            </li>
+                            <li><a href="app/?action=install">Install the app</a></li>
+                        </ul>
+                    </nav>
                     <nav aria-label="Legal">
                         <h3>Legal</h3>
                         <ul>
@@ -1139,6 +1322,33 @@
                 </div>
             </div>
         </footer>
+
+        <!-- WhatsApp button and help chat -->
+        <div class="dock">
+            <section class="chat" id="chat" role="dialog" aria-label="FiscoFX help" hidden>
+                <div class="chat-head">
+                    <div>
+                        <strong>FiscoFX help</strong>
+                        <small>Answers from a built-in help list, not live AI.</small>
+                    </div>
+                    <button type="button" id="chat-close" aria-label="Close help">×</button>
+                </div>
+                <div class="chat-log" id="chat-log" aria-live="polite">
+                    <p>Hi! Ask me a simple question, or tap one below.</p>
+                </div>
+                <div class="chat-chips" id="chat-chips"></div>
+                <form class="chat-form" id="chat-form">
+                    <input id="chat-input" aria-label="Your question" placeholder="Type a question…" maxlength="200" />
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+            <div class="dock-buttons">
+                <a class="dock-wa" href="https://wa.me/254734042807" target="_blank" rel="noopener noreferrer"
+                    >WhatsApp</a
+                >
+                <button class="dock-chat" id="chat-open" type="button" aria-expanded="false">Help</button>
+            </div>
+        </div>
 
         <script>
             // Where each button goes. Change these when the real pages exist.
@@ -1175,6 +1385,105 @@
                     nav.classList.remove('is-open');
                     toggle.setAttribute('aria-expanded', 'false');
                 });
+            });
+
+            // ---------- Help chat: a keyword list, nothing is sent anywhere ----------
+            var WHATSAPP = ['WhatsApp us', 'https://wa.me/254734042807'];
+            var GROUP = ['Join WhatsApp group', 'https://chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G?s=sw&p=i&iam=2'];
+            var ANSWERS = [
+                {
+                    q: 'What is FiscoFX?',
+                    keys: /what is|who are|about|fiscofx/,
+                    a: 'FiscoFX is a trading workspace with charts, watchlists, a bot builder and portfolio tools.',
+                },
+                {
+                    q: 'How do I start?',
+                    keys: /start|begin|account|sign|register|log ?in|join the site/,
+                    a: 'Press Log In or Create Account. You sign in or register with Deriv, then come back here. Try a demo account first.',
+                    links: [['Log in', 'app/?action=login']],
+                },
+                {
+                    q: 'Can I install the app?',
+                    keys: /install|download|app|phone|desktop|android|iphone/,
+                    a: 'Yes, on a phone or a computer.',
+                    links: [['Install the app', 'app/?action=install']],
+                },
+                {
+                    q: 'Is profit guaranteed?',
+                    keys: /profit|guarantee|win|safe|risk|lose|loss|money/,
+                    a: 'No. Trading can lose money and nobody can guarantee profit. Only use money you can afford to lose.',
+                },
+                {
+                    q: 'How do I contact you?',
+                    keys: /contact|whatsapp|support|help|number|group|human|agent/,
+                    a: 'Message us on WhatsApp or join the group. Never send anyone your password or login code.',
+                    links: [WHATSAPP, GROUP],
+                },
+            ];
+            var chat = document.getElementById('chat');
+            var chatOpen = document.getElementById('chat-open');
+            var log = document.getElementById('chat-log');
+            var input = document.getElementById('chat-input');
+
+            function showChat(open) {
+                chat.hidden = !open;
+                chatOpen.setAttribute('aria-expanded', String(open));
+                if (open) input.focus();
+            }
+            function say(text, links, mine) {
+                var p = document.createElement('p');
+                p.textContent = text;
+                if (mine) p.className = 'me';
+                (links || []).forEach(function (link) {
+                    var a = document.createElement('a');
+                    a.textContent = link[0];
+                    a.href = link[1];
+                    if (/^https:/.test(link[1])) {
+                        a.target = '_blank';
+                        a.rel = 'noopener noreferrer';
+                    }
+                    p.appendChild(document.createElement('br'));
+                    p.appendChild(a);
+                });
+                log.appendChild(p);
+                log.scrollTop = log.scrollHeight;
+            }
+            function ask(question) {
+                var text = question.trim();
+                if (!text) return;
+                say(text, null, true);
+                var hit =
+                    ANSWERS.filter(function (item) {
+                        return item.q === text;
+                    })[0] ||
+                    ANSWERS.filter(function (item) {
+                        return item.keys.test(text.toLowerCase());
+                    })[0];
+                if (hit) say(hit.a, hit.links);
+                else say('I do not know that one. Please ask a person on WhatsApp.', [WHATSAPP, GROUP]);
+            }
+            ANSWERS.forEach(function (item) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.textContent = item.q;
+                b.addEventListener('click', function () {
+                    ask(item.q);
+                });
+                document.getElementById('chat-chips').appendChild(b);
+            });
+            chatOpen.addEventListener('click', function () {
+                showChat(chat.hidden);
+            });
+            document.getElementById('chat-close').addEventListener('click', function () {
+                showChat(false);
+            });
+            chat.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') showChat(false);
+            });
+            document.getElementById('chat-form').addEventListener('submit', function (event) {
+                event.preventDefault();
+                ask(input.value);
+                input.value = '';
             });
 
             // ---------- Illustrative charts (generated, not market data) ----------

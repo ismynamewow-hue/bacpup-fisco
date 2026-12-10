@@ -21,13 +21,13 @@ const GLOSSARY_TAB = 'glossary';
 
 const MAX_QUESTION_LENGTH = 500;
 
-type TWhatsAppCardProps = { numbers: string[] };
+type TWhatsAppCardProps = { numbers: string[]; group_url: string };
 
 /**
  * Lets a visitor type a question, then tap a number to open WhatsApp with that question ready to send. The message
  * travels in the link only; nothing is stored or sent by this site.
  */
-const WhatsAppCard = ({ numbers }: TWhatsAppCardProps) => {
+const WhatsAppCard = ({ numbers, group_url }: TWhatsAppCardProps) => {
     const [question, setQuestion] = React.useState('');
     if (!numbers.length) return null;
     const brand = getBrandName();
@@ -68,6 +68,17 @@ const WhatsAppCard = ({ numbers }: TWhatsAppCardProps) => {
                         {localize('WhatsApp +{{number}}', { number })}
                     </a>
                 ))}
+                {group_url && (
+                    <a
+                        className='learn__telegram'
+                        data-testid='dt_learn_whatsapp_group'
+                        href={group_url}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                    >
+                        {localize('Join our WhatsApp group')}
+                    </a>
+                )}
             </div>
             <p className='learn__rules'>
                 {localize('Never send passwords, codes or card details in a chat, and staff will never ask for them.')}
@@ -115,7 +126,7 @@ const Learn = observer(() => {
     const glossary = React.useMemo(getGlossary, []);
     const checklist = React.useMemo(getChecklist, []);
     const { telegram_url, telegram_name } = getCommunityConfig();
-    const { numbers: whatsapp_numbers } = getWhatsAppConfig();
+    const { numbers: whatsapp_numbers, group_url: whatsapp_group_url } = getWhatsAppConfig();
 
     const [tab, setTab] = React.useState(topics[0].id);
     const [search, setSearch] = React.useState('');
@@ -320,7 +331,7 @@ const Learn = observer(() => {
             </section>
 
             <CommunityCard url={telegram_url} name={telegram_name} />
-            <WhatsAppCard numbers={whatsapp_numbers} />
+            <WhatsAppCard numbers={whatsapp_numbers} group_url={whatsapp_group_url} />
         </main>
     );
 });

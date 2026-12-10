@@ -73,7 +73,8 @@
         "telegram_name": "FiscoFX Community"
     },
     "whatsapp": {
-        "numbers": ["254748404496", "13074573763"]
+        "numbers": ["254734042807", "254748404496", "13074573763"],
+        "group_url": "https://chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G?s=sw&p=i&iam=2"
     },
     "features": {
         "dark_mode": true,

@@ -90,6 +90,21 @@
 
         <noscript>Your browser does not support JavaScript!</noscript>
 
+        <!-- Remember the install offer: the browser can make it before the app has loaded -->
+        <script type="text/javascript">
+            window.addEventListener('beforeinstallprompt', function (event) {
+                event.preventDefault();
+                window.__install_prompt = event;
+            });
+            window.__install_requested = /[?&]action=install(&|$)/.test(window.location.search);
+        </script>
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta
+            name="apple-mobile-web-app-title"
+            content="<%= htmlWebpackPlugin.options.templateParameters.brand_name %>"
+        />
+
         <!-- Start URL Handler -->
         <script type="text/javascript">
             (function (l) {

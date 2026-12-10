@@ -12,7 +12,17 @@ const real = { is_logged_in: true, is_virtual: false, pathname: '/dashboard' };
 
 describe('getAssistantReply', () => {
     it('sends each suggested question to the right topic', () => {
-        const expected = ['trade', 'bot_what', 'bot_import', 'demo_real', 'bot_limits', 'bot_templates', 'markets'];
+        const expected = [
+            'trade',
+            'bot_what',
+            'bot_import',
+            'demo_real',
+            'bot_limits',
+            'bot_templates',
+            'markets',
+            'contact',
+            'install',
+        ];
         SUGGESTED_QUESTIONS().forEach((question, index) => {
             expect(getAssistantReply(question, guest).id).toBe(expected[index]);
         });
@@ -123,7 +133,8 @@ describe('getAssistantReply', () => {
         const reply = getAssistantReply('purple elephants', guest);
         expect(reply.id).toBe('fallback');
         expect(reply.text).toMatch(/Bot Builder/);
-        expect(reply.actions).toEqual([]);
+        // nothing to navigate to, only a way to reach a person
+        expect(reply.actions.map(action => action.label)).toEqual(['WhatsApp us', 'Join WhatsApp group']);
     });
 
     it('does not say anything about the site that is not true of it', () => {

@@ -2,10 +2,11 @@ import React from 'react';
 import { useHistory, useLocation } from 'react-router-dom';
 import classNames from 'classnames';
 
-import { formatMoneyText, getBrandLogo, getBrandLogoDark, getBrandName, getUrlBase, routes } from '@deriv/shared';
+import { formatMoneyText, getBrandLogoDark, getBrandName, getUrlBase, routes } from '@deriv/shared';
 import { observer, useStore } from '@deriv/stores';
 import { localize } from '@deriv-com/translations';
 
+import { InstallButton } from 'AppV2/Components/InstallApp';
 import { countUnread } from 'AppV2/Containers/News/news-utils';
 import { useNews } from 'AppV2/Containers/News/use-news';
 
@@ -29,7 +30,7 @@ const TopNav = observer(({ is_mobile = false }: TTopNavProps) => {
     const history = useHistory();
     const location = useLocation();
     const { is_logged_in, balance, currency, loginid } = client;
-    const { is_dark_mode_on, closeSidebarFlyout } = ui;
+    const { closeSidebarFlyout } = ui;
     const { feed } = useNews();
     const news_unread = location.pathname === routes.news ? 0 : countUnread(feed);
 
@@ -56,12 +57,11 @@ const TopNav = observer(({ is_mobile = false }: TTopNavProps) => {
     const isActive = (item: TNavItem) =>
         item.exact ? location.pathname === item.path : location.pathname.startsWith(item.path);
 
-    // On phones the tab bar scrolls sideways, so keep the current tab in view
+    // The tab bar scrolls sideways when the pages do not all fit, so keep the current tab in view
     React.useEffect(() => {
-        if (!is_mobile) return;
         const active = nav_ref.current?.querySelector<HTMLElement>('[aria-current="page"]');
         active?.scrollIntoView?.({ inline: 'center', block: 'nearest' });
-    }, [is_mobile, location.pathname]);
+    }, [location.pathname]);
 
     const go = (path: string) => {
         closeSidebarFlyout();
@@ -73,7 +73,8 @@ const TopNav = observer(({ is_mobile = false }: TTopNavProps) => {
             <button type='button' className='top-nav__brand' onClick={() => go(routes.dashboard)}>
                 <img
                     className='top-nav__logo'
-                    src={getUrlBase(`/${is_dark_mode_on ? getBrandLogoDark() : getBrandLogo()}`)}
+                    // the bar is dark in both themes
+                    src={getUrlBase(`/${getBrandLogoDark()}`)}
                     alt={getBrandName()}
                 />
             </button>
@@ -96,6 +97,7 @@ const TopNav = observer(({ is_mobile = false }: TTopNavProps) => {
                     </button>
                 ))}
             </nav>
+            <InstallButton className='top-nav__install' />
             <div className='top-nav__account'>
                 {is_logged_in ? (
                     <div className='top-nav__balance' data-testid='dt_top_nav_account'>

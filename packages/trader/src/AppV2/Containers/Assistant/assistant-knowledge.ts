@@ -1,4 +1,4 @@
-import { routes } from '@deriv/shared';
+import { buildWhatsAppLink, getBrandName, getWhatsAppConfig, routes } from '@deriv/shared';
 import { localize } from '@deriv-com/translations';
 
 /*
@@ -7,7 +7,7 @@ import { localize } from '@deriv-com/translations';
  * and offer buttons that take the person to the right page.
  */
 
-export type TAssistantAction = { label: string; path?: string; login?: boolean };
+export type TAssistantAction = { label: string; path?: string; login?: boolean; href?: string; install?: boolean };
 
 export type TAssistantContext = { is_logged_in: boolean; is_virtual: boolean; pathname: string };
 
@@ -22,7 +22,70 @@ type TTopic = {
 
 const go = (label: string, path: string): TAssistantAction => ({ label, path });
 
+/** Buttons that open a WhatsApp chat or the group; empty when neither is set in brand.config.json. */
+export const whatsAppActions = (): TAssistantAction[] => {
+    const { numbers, group_url } = getWhatsAppConfig();
+    return [
+        ...(numbers.length ? [{ label: localize('WhatsApp us'), href: buildWhatsAppLink(numbers[0]) }] : []),
+        ...(group_url ? [{ label: localize('Join WhatsApp group'), href: group_url }] : []),
+    ];
+};
+
 const topics = (): TTopic[] => [
+    {
+        id: 'contact',
+        keywords: [
+            'whatsapp',
+            'contact',
+            'contact you',
+            'support',
+            'talk to someone',
+            'talk to a person',
+            'human',
+            'agent',
+            'phone number',
+            'your number',
+            'group',
+            'join group',
+            'community',
+        ],
+        answer: () =>
+            localize(
+                'You can message us on WhatsApp or join our WhatsApp group. Never send anyone your password, login code or API token.'
+            ),
+        actions: whatsAppActions,
+    },
+    {
+        id: 'install',
+        keywords: [
+            'install',
+            'install app',
+            'install the app',
+            'download app',
+            'download the app',
+            'mobile app',
+            'phone app',
+            'desktop app',
+            'home screen',
+            'android',
+            'iphone',
+        ],
+        answer: () =>
+            localize(
+                'You can install this site as an app on a phone or a computer. It then opens from its own icon, in its own window. Press the button below to start.'
+            ),
+        actions: () => [{ label: localize('Install app'), install: true }],
+    },
+    {
+        id: 'about',
+        keywords: ['what is fiscofx', 'who are you', 'about this site', 'what do you do', 'is it free'],
+        answer: () =>
+            localize(
+                '{{brand}} is a trading workspace with charts, watchlists, a bot builder and portfolio tools. Trades are placed on your own Deriv account.',
+                { brand: getBrandName() }
+            ),
+    },
+
     {
         id: 'greeting',
         keywords: ['hello', 'hi', 'hey', 'good morning', 'good evening', 'start', 'help'],
@@ -457,6 +520,8 @@ export const SUGGESTED_QUESTIONS = () => [
     localize('How do I stop losing too much?'),
     localize('Where are the ready-made bots?'),
     localize('How do I use the watchlist?'),
+    localize('How do I contact you?'),
+    localize('How do I install the app?'),
 ];
 
 const normalise = (text: string) =>
@@ -497,9 +562,9 @@ export const getAssistantReply = (question: string, ctx: TAssistantContext): TAs
         return {
             id: 'fallback',
             text: localize(
-                'I did not quite get that. I can help with trading, markets and the watchlist, charts, the Bot Builder (building, importing, ready-made templates, running, limits), the risk calculator, copy trading, demo vs real accounts and your reports. Try one of the questions below.'
+                'I did not quite get that. I can help with trading, markets and the watchlist, charts, the Bot Builder (building, importing, ready-made templates, running, limits), the risk calculator, copy trading, demo vs real accounts and your reports. Try one of the questions below, or ask a person on WhatsApp.'
             ),
-            actions: [],
+            actions: whatsAppActions(),
         };
     }
     return { id: best.id, text: best.answer(ctx), actions: best.actions?.(ctx) ?? [] };
