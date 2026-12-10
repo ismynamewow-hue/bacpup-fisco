@@ -9,7 +9,9 @@ import { MAX_TICKS } from './bulk-api';
 import { MARKETS } from './bulk-markets';
 import { MAX_DURATION_TICKS } from './bulk-utils';
 import {
+    baselineChance,
     digitPercentages,
+    digitProblem,
     digitRings,
     getMode,
     getModes,
@@ -75,6 +77,28 @@ const LiveBulkView = observer(() => {
     const total_stake =
         Number.isFinite(stake_value) && Number.isFinite(count_value) ? round2(stake_value * count_value) : 0;
     const is_busy = snapshot.placing > 0;
+
+    // Over takes the digits 0 to 8 and Under 1 to 9, so one digit can suit one side and not the other
+    const side_problems = config.sides.map(side =>
+        config.needs_barrier ? digitProblem(side.contract_type, barrier_value) : null
+    );
+    const digit_problem = side_problems.filter(Boolean).join(' ');
+
+    /** Why the buttons are off for a reason the user can fix or wait out (a demo-account problem has its own banner). */
+    const blockedReason = (): string | null => {
+        if (!can_trade) return null;
+        if (ticks.status === 'loading') return localize('Waiting for the first ticks of this market...');
+        if (snapshot.halted) return localize('Trading is stopped. Press "Resume trading" in the Transactions tab.');
+        if (is_busy) return localize('Placing your contracts. You can trade again once they are placed.');
+        return null;
+    };
+    const blocked_reason = blockedReason();
+
+    // when the newest contract could not be placed, say why here, not only in the Journal tab
+    const last_failure =
+        snapshot.transactions[0]?.status === 'failed'
+            ? [...snapshot.journal].reverse().find(entry => entry.level === 'error')?.message
+            : undefined;
 
     const changeMode = (next: string) => {
         setMode(next as TLiveMode);
@@ -151,17 +175,48 @@ const LiveBulkView = observer(() => {
                             options={TICK_WINDOWS.map(item => [item, item])}
                             onChange={setTickWindow}
                         />
-                        {config.needs_barrier && (
-                            <Field
-                                id='live_barrier'
-                                testid='dt_live_barrier'
-                                label={localize('Prediction')}
-                                value={barrier}
-                                onChange={setBarrier}
-                                step='1'
-                            />
-                        )}
                     </div>
+
+                    {config.needs_barrier && (
+                        <div
+                            className='live-bulk__picker'
+                            role='group'
+                            aria-labelledby='live_picker_label'
+                            data-testid='dt_live_picker'
+                        >
+                            <span id='live_picker_label' className='live-bulk__caption'>
+                                {mode === 'match_differ'
+                                    ? localize('Choose your digit')
+                                    : localize('Choose your barrier digit')}
+                            </span>
+                            <div className='live-bulk__picker-row'>
+                                {Array.from({ length: 10 }, (_, digit) => (
+                                    <button
+                                        key={digit}
+                                        type='button'
+                                        className={`live-bulk__pick${barrier_value === digit ? ' live-bulk__pick--active' : ''}`}
+                                        aria-pressed={barrier_value === digit}
+                                        data-testid={`dt_live_pick_${digit}`}
+                                        onClick={() => {
+                                            setBarrier(String(digit));
+                                            setMessage(null);
+                                        }}
+                                    >
+                                        {digit}
+                                    </button>
+                                ))}
+                            </div>
+                            <p className='live-bulk__note' data-testid='dt_live_pick_hint'>
+                                {mode === 'match_differ'
+                                    ? localize(
+                                          'Matches wins if the last digit of the final tick is your digit. Differs wins if it is any other digit.'
+                                      )
+                                    : localize(
+                                          'Over wins if the last digit is higher than your digit (digits 0 to 8). Under wins if it is lower (digits 1 to 9).'
+                                      )}
+                            </p>
+                        </div>
+                    )}
 
                     <div className='live-bulk__tick' aria-live='off'>
                         <span className='live-bulk__caption'>{localize('Current tick')}</span>
@@ -282,16 +337,44 @@ const LiveBulkView = observer(() => {
                                 type='button'
                                 className={`live-bulk__action live-bulk__action--${index === 0 ? 'first' : 'second'}`}
                                 data-testid={`dt_live_buy_${index}`}
-                                disabled={!can_trade || is_busy || snapshot.halted || ticks.status !== 'ready'}
+                                disabled={
+                                    !can_trade ||
+                                    is_busy ||
+                                    snapshot.halted ||
+                                    ticks.status !== 'ready' ||
+                                    side_problems[index] !== null
+                                }
                                 onClick={() => buy(index as 0 | 1)}
                             >
-                                <span className='live-bulk__action-label'>{side.label}</span>
+                                <span className='live-bulk__action-label'>
+                                    {config.needs_barrier ? `${side.label} ${barrier_value}` : side.label}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_odds_${index}`}>
+                                    {localize('Chance to win {{odds}}%', {
+                                        odds: baselineChance(side.contract_type, barrier_value),
+                                    })}
+                                </span>
                                 <span className='live-bulk__action-share' data-testid={`dt_live_share_${index}`}>
                                     {shares[index].toFixed(2)}%
                                 </span>
                             </button>
                         ))}
                     </div>
+                    {digit_problem && (
+                        <p className='stake-tool__error' role='alert' data-testid='dt_live_digit_problem'>
+                            {digit_problem}
+                        </p>
+                    )}
+                    {blocked_reason && (
+                        <p className='live-bulk__message' role='status' data-testid='dt_live_reason'>
+                            {blocked_reason}
+                        </p>
+                    )}
+                    {last_failure && (
+                        <p className='stake-tool__error' role='alert' data-testid='dt_live_failure'>
+                            {localize('The last contract was not placed: {{reason}}', { reason: last_failure })}
+                        </p>
+                    )}
                     <p className='live-bulk__note'>
                         {localize(
                             'The percentage under each button is how often that side would have won in the last {{count}} ticks. The payout already allows for the odds, and past ticks do not change the next one.',

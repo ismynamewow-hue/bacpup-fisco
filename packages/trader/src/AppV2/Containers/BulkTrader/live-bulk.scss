@@ -211,6 +211,47 @@
         transform: translateX(-50%);
     }
 
+    /* ------------------------------ digit picker ------------------------------ */
+
+    &__picker {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    &__picker-row {
+        display: grid;
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        gap: 0.6rem;
+
+        @media (max-width: 480px) {
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+    }
+
+    &__pick {
+        min-height: 4.4rem;
+        border: 1px solid var(--live-line);
+        border-radius: 0.8rem;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-size: 1.8rem;
+        font-weight: 800;
+        cursor: pointer;
+
+        &--active {
+            border-color: var(--live-current);
+            background-color: var(--live-current);
+            color: #fff;
+        }
+
+        &:focus-visible {
+            outline: 0.3rem solid var(--brand-primary);
+            outline-offset: 0.2rem;
+        }
+    }
+
     /* ------------------------------ latest results ------------------------------ */
 
     &__strip {
@@ -304,6 +345,14 @@
         font-size: 1.8rem;
         font-weight: 800;
         text-align: center;
+    }
+
+    &__action-odds {
+        padding: 0 1rem 1.4rem;
+        font-size: 1.2rem;
+        font-weight: 700;
+        text-align: center;
+        opacity: 0.9;
     }
 
     &__action-share {

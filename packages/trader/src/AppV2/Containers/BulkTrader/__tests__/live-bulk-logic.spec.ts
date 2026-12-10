@@ -1,5 +1,7 @@
 import {
+    baselineChance,
     digitPercentages,
+    digitProblem,
     digitRings,
     MAX_LIVE_TRADES,
     patternStrip,
@@ -193,5 +195,55 @@ describe('transactionsToCsv', () => {
     it('quotes text that has a comma or a quote in it', () => {
         const csv = transactionsToCsv([row({ symbol_name: 'Index, "special"' })]);
         expect(csv).toContain('"Index, ""special"""');
+    });
+});
+
+describe('baselineChance', () => {
+    it('gives the odds each contract has before any tick is seen', () => {
+        expect(baselineChance('DIGITEVEN', NaN)).toBe(50);
+        expect(baselineChance('DIGITODD', NaN)).toBe(50);
+        expect(baselineChance('DIGITMATCH', 4)).toBe(10);
+        expect(baselineChance('DIGITDIFF', 4)).toBe(90);
+        // Over 7 wins on 8 and 9, Under 3 on 0, 1 and 2
+        expect(baselineChance('DIGITOVER', 7)).toBe(20);
+        expect(baselineChance('DIGITUNDER', 3)).toBe(30);
+    });
+
+    it('scales Over and Under with the digit, from 10% to 90%', () => {
+        expect(baselineChance('DIGITOVER', 8)).toBe(10);
+        expect(baselineChance('DIGITOVER', 0)).toBe(90);
+        expect(baselineChance('DIGITUNDER', 1)).toBe(10);
+        expect(baselineChance('DIGITUNDER', 9)).toBe(90);
+    });
+
+    it('makes the two sides of a pair add up to 100, apart from the digit Over/Under leave out', () => {
+        expect(baselineChance('DIGITMATCH', 6) + baselineChance('DIGITDIFF', 6)).toBe(100);
+        expect(baselineChance('DIGITEVEN', NaN) + baselineChance('DIGITODD', NaN)).toBe(100);
+        expect(baselineChance('DIGITOVER', 6) + baselineChance('DIGITUNDER', 6)).toBe(90);
+    });
+});
+
+describe('digitProblem', () => {
+    it('needs no digit for Even and Odd', () => {
+        expect(digitProblem('DIGITEVEN', NaN)).toBeNull();
+        expect(digitProblem('DIGITODD', NaN)).toBeNull();
+    });
+
+    it('takes every digit for Matches and Differs', () => {
+        for (let digit = 0; digit <= 9; digit += 1) {
+            expect(digitProblem('DIGITMATCH', digit)).toBeNull();
+            expect(digitProblem('DIGITDIFF', digit)).toBeNull();
+        }
+        expect(digitProblem('DIGITMATCH', NaN)).toMatch(/0 to 9/);
+        expect(digitProblem('DIGITDIFF', 10)).toMatch(/0 to 9/);
+    });
+
+    it('takes 0 to 8 for Over and 1 to 9 for Under', () => {
+        expect(digitProblem('DIGITOVER', 0)).toBeNull();
+        expect(digitProblem('DIGITOVER', 8)).toBeNull();
+        expect(digitProblem('DIGITOVER', 9)).toMatch(/Over works with the digits 0 to 8/);
+        expect(digitProblem('DIGITUNDER', 1)).toBeNull();
+        expect(digitProblem('DIGITUNDER', 9)).toBeNull();
+        expect(digitProblem('DIGITUNDER', 0)).toMatch(/Under works with the digits 1 to 9/);
     });
 });
