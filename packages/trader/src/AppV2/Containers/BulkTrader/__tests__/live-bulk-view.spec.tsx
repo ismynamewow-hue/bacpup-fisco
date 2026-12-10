@@ -156,7 +156,7 @@ describe('Bulk Trader page', () => {
             await ready();
             expect(screen.queryByTestId('dt_live_picker')).not.toBeInTheDocument();
 
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'match_differ' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_match_differ'));
             expect(screen.getAllByTestId(/^dt_live_pick_\d$/)).toHaveLength(10);
             expect(screen.getByTestId('dt_live_pick_5')).toHaveAttribute('aria-pressed', 'true');
             expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Differs 5');
@@ -164,7 +164,7 @@ describe('Bulk Trader page', () => {
             expect(screen.getByTestId('dt_live_odds_0')).toHaveTextContent('Chance to win 90%');
             expect(screen.getByTestId('dt_live_odds_1')).toHaveTextContent('Chance to win 10%');
 
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_over_under'));
             expect(screen.getByTestId('dt_live_pick_4')).toHaveAttribute('aria-pressed', 'true');
             expect(screen.getByTestId('dt_live_buy_0')).toHaveTextContent('Over 4');
             expect(screen.getByTestId('dt_live_buy_1')).toHaveTextContent('Under 4');
@@ -180,7 +180,7 @@ describe('Bulk Trader page', () => {
         it('sends the digit that was picked and updates the odds', async () => {
             renderPage();
             await ready();
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_over_under'));
             fireEvent.click(screen.getByTestId('dt_live_pick_7'));
             expect(screen.getByTestId('dt_live_pick_7')).toHaveAttribute('aria-pressed', 'true');
             expect(screen.getByTestId('dt_live_pick_4')).toHaveAttribute('aria-pressed', 'false');
@@ -197,7 +197,7 @@ describe('Bulk Trader page', () => {
         it('turns off the side that cannot take the picked digit and says why', async () => {
             renderPage();
             await ready();
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'over_under' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_over_under'));
 
             fireEvent.click(screen.getByTestId('dt_live_pick_9'));
             expect(screen.getByTestId('dt_live_buy_0')).toBeDisabled();
@@ -216,7 +216,7 @@ describe('Bulk Trader page', () => {
         it('lets Matches and Differs take every digit', async () => {
             renderPage();
             await ready();
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'match_differ' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_match_differ'));
             [0, 9].forEach(digit => {
                 fireEvent.click(screen.getByTestId(`dt_live_pick_${digit}`));
                 expect(screen.getByTestId('dt_live_buy_0')).toBeEnabled();
@@ -241,7 +241,7 @@ describe('Bulk Trader page', () => {
             });
             expect(screen.getByTestId('dt_live_message')).toHaveTextContent('Placing 1 x Even.');
 
-            fireEvent.change(screen.getByTestId('dt_live_mode'), { target: { value: 'match_differ' } });
+            fireEvent.click(screen.getByTestId('dt_live_mode_match_differ'));
             fireEvent.change(screen.getByTestId('dt_live_stake'), { target: { value: '2' } });
             fireEvent.change(screen.getByTestId('dt_live_count'), { target: { value: '5' } });
             fireEvent.click(screen.getByTestId('dt_live_buy_1'));
@@ -442,6 +442,40 @@ describe('Bulk Trader page', () => {
             const lines = within(screen.getByTestId('dt_live_journal')).getAllByRole('listitem');
             expect(lines[0]).toHaveTextContent('second line');
             expect(lines[1]).toHaveTextContent('first line');
+        });
+
+        it('shows the winning digits of each side for the chosen contract and digit', async () => {
+            renderPage();
+            await ready();
+            expect(screen.getByTestId('dt_live_wins_0')).toHaveTextContent('Wins on 0 2 4 6 8');
+            expect(screen.getByTestId('dt_live_wins_1')).toHaveTextContent('Wins on 1 3 5 7 9');
+
+            fireEvent.click(screen.getByTestId('dt_live_mode_over_under'));
+            fireEvent.click(screen.getByTestId('dt_live_pick_5'));
+            expect(screen.getByTestId('dt_live_wins_0')).toHaveTextContent('Wins on 6 7 8 9');
+            expect(screen.getByTestId('dt_live_wins_1')).toHaveTextContent('Wins on 0 1 2 3 4');
+            expect(screen.getByTestId('dt_live_rule')).toHaveTextContent('Your digit itself wins for neither side');
+
+            fireEvent.click(screen.getByTestId('dt_live_pick_9'));
+            expect(screen.getByTestId('dt_live_wins_0')).toHaveTextContent('Not offered for this digit');
+        });
+
+        it('shows what the server would pay on each side', async () => {
+            renderPage();
+            await ready();
+            await waitFor(() =>
+                expect(screen.getByTestId('dt_live_payout_0')).toHaveTextContent('Pays $19.50 (profit $9.50)')
+            );
+            expect(mockFetchQuote).toHaveBeenCalledWith(expect.objectContaining({ contract_type: 'DIGITODD' }));
+        });
+
+        it('says when no payout could be read', async () => {
+            mockFetchQuote.mockRejectedValue(new Error('nope'));
+            renderPage();
+            await ready();
+            await waitFor(() =>
+                expect(screen.getByTestId('dt_live_payout_1')).toHaveTextContent('Payout not available')
+            );
         });
     });
 });

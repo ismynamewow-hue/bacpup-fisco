@@ -91,4 +91,31 @@ describe('Assistant', () => {
         fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
         expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     });
+
+    it('has a WhatsApp button that opens a chat with the main number', () => {
+        renderAssistant();
+        expect(screen.getByTestId('dt_assistant_whatsapp')).toHaveAttribute('href', 'https://wa.me/254734042807');
+    });
+
+    it('offers WhatsApp and the group when asked how to contact', () => {
+        renderAssistant();
+        openGuide();
+        fireEvent.click(screen.getByText('How do I contact you?'));
+        expect(screen.getByRole('link', { name: 'WhatsApp us' })).toHaveAttribute('href', 'https://wa.me/254734042807');
+        expect(screen.getByRole('link', { name: 'Join WhatsApp group' })).toHaveAttribute(
+            'href',
+            expect.stringMatching(/^https:\/\/chat\.whatsapp\.com\//)
+        );
+    });
+
+    it('offers to install the app and opens the install window', () => {
+        const onOpen = jest.fn();
+        window.addEventListener('app:open-install', onOpen);
+        renderAssistant();
+        openGuide();
+        fireEvent.click(screen.getByText('How do I install the app?'));
+        fireEvent.click(screen.getByRole('button', { name: 'Install app' }));
+        expect(onOpen).toHaveBeenCalledTimes(1);
+        window.removeEventListener('app:open-install', onOpen);
+    });
 });

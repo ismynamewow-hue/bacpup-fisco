@@ -6,12 +6,15 @@
 .top-nav {
     display: flex;
     align-items: center;
-    gap: 2.4rem;
+    gap: 1.2rem;
     height: var(--top-nav-height);
     padding: 0 2rem;
     box-sizing: border-box;
-    background-color: var(--color-surface-primary);
-    border-bottom: 1px solid var(--color-surface-border);
+    // Dark, coloured bar in both themes, so the page tabs stand out from the page itself
+    background: linear-gradient(100deg, #0b1220 0%, #152452 55%, #0b3d4a 100%);
+    border-bottom: 0.3rem solid transparent;
+    border-image: linear-gradient(90deg, var(--brand-primary), var(--brand-tertiary)) 1;
+    color: #fff;
     position: relative;
     z-index: 101;
 
@@ -27,7 +30,7 @@
         cursor: pointer;
         border: 0;
         background: transparent;
-        color: var(--color-text-primary);
+        color: #fff;
     }
 
     &__brand {
@@ -46,10 +49,14 @@
     &__items {
         display: flex;
         align-items: center;
-        gap: 0.4rem;
+        gap: 0.2rem;
         flex: 1;
         min-width: 0;
-        overflow-x: auto;
+        height: 100%;
+        overflow: auto hidden;
+        // a slim bar shows there are more pages when they do not all fit
+        scrollbar-width: thin;
+        scrollbar-color: var(--brand-tertiary) transparent;
     }
 
     &__badge {
@@ -68,41 +75,61 @@
     &__item {
         position: relative;
         height: 4rem;
-        padding: 0 1.6rem;
+        flex: none;
+        padding: 0 1rem;
         border-radius: 0.8rem;
-        font-size: 1.4rem;
+        font-size: 1.3rem;
         font-weight: 600;
         white-space: nowrap;
-        color: var(--color-text-less-prominent, var(--brand-neutral));
+        color: #c3d0ea;
         transition:
             background-color 0.2s,
             color 0.2s;
 
         &:hover {
-            background-color: var(--color-surface-section);
-            color: var(--color-text-primary);
+            background-color: rgba(255, 255, 255, 0.12);
+            color: #fff;
         }
 
         &:focus-visible {
-            outline: 2px solid var(--brand-primary);
+            outline: 2px solid var(--brand-tertiary);
             outline-offset: 2px;
         }
 
-        &--active {
-            color: var(--brand-primary);
-            background-color: var(--color-surface-section);
+        // the active tab keeps its gradient under the pointer
+        &--active,
+        &--active:hover {
+            color: #fff;
+            background: linear-gradient(135deg, var(--brand-primary), #6a3df0);
+            box-shadow: 0 0.2rem 1rem rgba(31, 107, 255, 0.45);
 
             &:after {
                 content: '';
                 position: absolute;
-                left: 1.6rem;
-                right: 1.6rem;
+                left: 1rem;
+                right: 1rem;
                 bottom: 0.4rem;
                 height: 0.3rem;
                 border-radius: 0.2rem;
                 background-color: var(--brand-tertiary);
             }
         }
+    }
+
+    &__install {
+        flex: none;
+        height: 3.4rem;
+        padding: 0 1.4rem;
+        border-radius: 999px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    // wins over the plain button reset above
+    button.top-nav__install {
+        background: var(--brand-tertiary);
+        color: #05231f;
     }
 
     &__account {
@@ -121,7 +148,7 @@
 
     &__loginid {
         font-size: 1.1rem;
-        color: var(--brand-neutral);
+        color: #9fb0cf;
     }
 
     &__amount {
@@ -131,7 +158,7 @@
 
     &__guest {
         font-size: 1.3rem;
-        color: var(--brand-neutral);
+        color: #9fb0cf;
     }
 
     // Phone layout: slim top bar (logo + balance) and the tabs as a bottom bar
@@ -166,12 +193,13 @@
             z-index: 102;
             flex: none;
             gap: 0;
+            scrollbar-color: auto;
             height: calc(var(--mobile-bottom-nav-height) + env(safe-area-inset-bottom));
             padding: 0 0.8rem env(safe-area-inset-bottom);
             box-sizing: border-box;
-            background-color: var(--color-surface-primary);
-            border-top: 1px solid var(--color-surface-border);
-            box-shadow: 0 -0.2rem 1.2rem rgba(0, 0, 0, 0.06);
+            background: linear-gradient(100deg, #0b1220 0%, #152452 55%, #0b3d4a 100%);
+            border-top: 0.2rem solid var(--brand-tertiary);
+            box-shadow: 0 -0.2rem 1.2rem rgba(0, 0, 0, 0.2);
             overflow-x: auto;
             overflow-y: hidden;
             scroll-snap-type: x proximity;

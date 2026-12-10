@@ -18,6 +18,24 @@
         font: inherit;
     }
 
+    &__buttons {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+    }
+
+    &__whatsapp {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 4.4rem;
+        height: 4.4rem;
+        border-radius: 50%;
+        background: #128c4b;
+        color: #fff;
+        box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.25);
+    }
+
     &__launcher {
         display: inline-flex;
         align-items: center;
@@ -31,6 +49,17 @@
         font-weight: 700;
         cursor: pointer;
         box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.25);
+
+        // a round icon on phones, so it covers less of the page
+        @include mobile-screen {
+            justify-content: center;
+            width: 4.4rem;
+            padding: 0;
+
+            span {
+                display: none;
+            }
+        }
 
         &:focus-visible {
             outline: 0.3rem solid var(--brand-tertiary, #9bbcff);
@@ -57,7 +86,7 @@
         justify-content: space-between;
         gap: 1.2rem;
         padding: 1.2rem 1.4rem;
-        background: #0e1620;
+        background: linear-gradient(120deg, #0b1220, #1d3a8a);
         color: #fff;
 
         strong {
@@ -120,7 +149,9 @@
         gap: 0.6rem;
         margin-top: 0.8rem;
 
-        button {
+        button,
+        a {
+            text-decoration: none;
             padding: 0.5rem 1rem;
             border: 1px solid var(--brand-primary, #0d5cff);
             border-radius: 1.6rem;

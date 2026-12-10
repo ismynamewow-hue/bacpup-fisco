@@ -211,6 +211,47 @@
         transform: translateX(-50%);
     }
 
+    /* ------------------------------ trade type ------------------------------ */
+
+    &__types {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    &__type {
+        min-height: 4.4rem;
+        padding: 0.6rem;
+        border: 1px solid var(--live-line);
+        border-radius: 0.8rem;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-size: 1.4rem;
+        font-weight: 800;
+        cursor: pointer;
+
+        &--active {
+            border-color: var(--live-first);
+            background-color: var(--live-first);
+            color: #fff;
+        }
+
+        &:focus-visible {
+            outline: 0.3rem solid var(--brand-primary);
+            outline-offset: 0.2rem;
+        }
+    }
+
+    &__rule {
+        margin: 0;
+        padding: 1rem 1.2rem;
+        border-radius: 0.8rem;
+        background-color: rgba(35, 128, 124, 0.1);
+        font-size: 1.3rem;
+        line-height: 1.5;
+    }
+
     /* ------------------------------ digit picker ------------------------------ */
 
     &__picker {
@@ -618,6 +659,16 @@
         &--error {
             color: var(--live-second);
         }
+    }
+}
+
+// The digit picker is also used by the simulator, which is outside .live-bulk
+.stake-tool__form .live-bulk__picker {
+    --live-current: #1b1b4b;
+    --live-line: var(--color-border-normal, #ced2d9);
+
+    .live-bulk__picker-row {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 }
 

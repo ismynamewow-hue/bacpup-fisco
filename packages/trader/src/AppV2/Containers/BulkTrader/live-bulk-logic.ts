@@ -97,6 +97,10 @@ export const baselineChance = (contract_type: TContractType, barrier: number): n
     Array.from({ length: 10 }, (_, digit) => digit).filter(digit => sideWins(contract_type, digit, barrier)).length *
     10;
 
+/** The last digits that settle this contract as a win, for example Over 5 gives 6, 7, 8, 9. */
+export const winningDigits = (contract_type: TContractType, barrier: number): number[] =>
+    Array.from({ length: 10 }, (_, digit) => digit).filter(digit => sideWins(contract_type, digit, barrier));
+
 /** What is wrong with the chosen digit for this contract, or `null` when it is accepted (or none is needed). */
 export const digitProblem = (contract_type: TContractType, barrier: number): string | null => {
     const rule = getContractRule(contract_type);

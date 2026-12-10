@@ -7,6 +7,7 @@ import { routes } from '@deriv/shared';
 import { useStore } from '@deriv/stores';
 import { useDevice } from '@deriv-com/ui';
 
+import InstallApp from 'AppV2/Components/InstallApp';
 import Sidebar from 'AppV2/Components/Layout/Sidebar/sidebar';
 import TopNav from 'AppV2/Components/Layout/TopNav';
 
@@ -67,6 +68,7 @@ const AppShell = observer(() => {
                 </div>
             </div>
             <Assistant />
+            <InstallApp />
             <NewsNotifier />
             <PriceAlertNotifier />
         </div>

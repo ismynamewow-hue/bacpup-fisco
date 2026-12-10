@@ -195,13 +195,17 @@ to send. The message only travels inside the link: this site stores and sends no
 
 ```json
 "whatsapp": {
-    "numbers": ["254700000000", "15551234567"]
+    "numbers": ["254700000000", "15551234567"],
+    "group_url": "https://chat.whatsapp.com/YOUR_INVITE_CODE"
 }
 ```
 
 Write each number in international form. A leading `+`, spaces and dashes are removed. A number that is not 8 to 15 digits,
 or that starts with `0`, is ignored, and at most 5 numbers are shown. The numbers are public once the site is built.
 Leave the list empty to hide the card. Rebuild after editing the file.
+
+The first number is also used by the WhatsApp button beside the site guide. `group_url` (only a `https://chat.whatsapp.com/...`
+invite) adds a group link to the card and the guide. The landing page (`landing/index.html`) is static, so change its links there too.
 
 ---
 

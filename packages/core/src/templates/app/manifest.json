@@ -2,10 +2,10 @@
     "name": "Deriv",
     "short_name": "Deriv",
     "description": "Deriv gives everyone an easy way to participate in the financial markets.",
-    "id": "/",
+    "id": "{start_url_base}",
     "start_url": "{start_url_base}",
     "display": "standalone",
-    "orientation": "portrait",
+    "orientation": "any",
     "icons": [
         {
             "src": "{root_url}public/images/common/logos/platform_logos/ic_platform_deriv_72x72.png",
@@ -41,11 +41,15 @@
             "src": "{root_url}public/images/common/logos/platform_logos/ic_platform_deriv_512x512.png",
             "type": "image/png",
             "sizes": "512x512"
+        },
+        {
+            "src": "{root_url}public/images/common/logos/platform_logos/ic_platform_maskable_512x512.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "maskable"
         }
     ],
     "background_color": "#414652",
     "theme_color": "#414652",
-    "prefer_related_applications": false,
-    "gcm_user_visible_only": true,
-    "gcm_sender_id": "370236002280"
+    "prefer_related_applications": false
 }

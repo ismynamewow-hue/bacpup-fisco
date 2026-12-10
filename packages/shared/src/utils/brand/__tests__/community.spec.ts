@@ -2,6 +2,7 @@ import {
     buildWhatsAppLink,
     getCommunityConfig,
     getWhatsAppConfig,
+    isWhatsAppGroupUrl,
     isTelegramUrl,
     normaliseWhatsAppNumber,
 } from '../brand';
@@ -69,6 +70,21 @@ describe('buildWhatsAppLink', () => {
 
 describe('getWhatsAppConfig', () => {
     it('reads the numbers in brand.config.json', () => {
-        expect(getWhatsAppConfig().numbers).toEqual(['254748404496', '13074573763']);
+        expect(getWhatsAppConfig().numbers).toEqual(['254734042807', '254748404496', '13074573763']);
+    });
+
+    it('reads the group invite link', () => {
+        expect(getWhatsAppConfig().group_url).toMatch(/^https:\/\/chat\.whatsapp\.com\/KV1UMnTW4ctAaJALq80S8G/);
+    });
+
+    it('only accepts a WhatsApp invite as the group link', () => {
+        expect(isWhatsAppGroupUrl('https://chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G')).toBe(true);
+        [
+            '',
+            'http://chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G',
+            'https://chat.whatsapp.com.evil.test/KV1UMnTW4ctAaJALq80S8G',
+            'https://evil.test/chat.whatsapp.com/KV1UMnTW4ctAaJALq80S8G',
+            'javascript:alert(1)',
+        ].forEach(url => expect(isWhatsAppGroupUrl(url)).toBe(false));
     });
 });

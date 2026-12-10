@@ -28,6 +28,8 @@ import {
     TContractType,
     TEntryRule,
 } from './bulk-utils';
+import DigitPicker from './digit-picker';
+import { winningDigits } from './live-bulk-logic';
 
 const TICK_COUNTS = ['300', '1000', '2500', String(MAX_TICKS)];
 const MAX_BULK_SIZE = 100;
@@ -260,17 +262,31 @@ const BulkTrader = observer(() => {
                             step='1'
                             min='1'
                         />
-                        {rule.needs_barrier && (
-                            <Field
-                                id='bulk_barrier'
-                                testid='dt_bulk_barrier'
-                                label={localize('Prediction (last digit)')}
-                                value={barrier}
-                                onChange={setBarrier}
-                                step='1'
-                            />
-                        )}
                     </div>
+                    {rule.needs_barrier && (
+                        <DigitPicker
+                            prefix='bulk'
+                            label={
+                                contract === 'DIGITOVER' || contract === 'DIGITUNDER'
+                                    ? localize('Choose your barrier digit')
+                                    : localize('Choose your digit')
+                            }
+                            value={toNumber(barrier)}
+                            onPick={digit => setBarrier(String(digit))}
+                        />
+                    )}
+                    {contract.startsWith('DIGIT') && (
+                        <p className='live-bulk__note' data-testid='dt_bulk_winning_digits'>
+                            {isValidContractSetup(contract, rule.min_ticks, toNumber(barrier))
+                                ? localize('Wins when the last digit of the final tick is {{digits}}.', {
+                                      digits: winningDigits(contract, toNumber(barrier)).join(', '),
+                                  })
+                                : localize('This digit is not offered. Use {{low}} to {{high}}.', {
+                                      low: rule.barrier_range[0],
+                                      high: rule.barrier_range[1],
+                                  })}
+                        </p>
+                    )}
                     <Field
                         id='bulk_size'
                         testid='dt_bulk_size'

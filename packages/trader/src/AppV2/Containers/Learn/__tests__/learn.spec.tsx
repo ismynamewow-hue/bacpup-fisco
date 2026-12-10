@@ -153,12 +153,20 @@ describe('<Learn />', () => {
         it('shows a link for each number that opens a chat', () => {
             renderPage();
             expect(screen.getByTestId('dt_learn_whatsapp')).toHaveTextContent('Ask us on WhatsApp');
+            const numbers = ['254734042807', '254748404496', '13074573763'];
+            numbers.forEach((number, index) => {
+                const link = screen.getByTestId(`dt_learn_whatsapp_link_${index}`);
+                expect(link).toHaveTextContent(`WhatsApp +${number}`);
+                expect(link).toHaveAttribute(
+                    'href',
+                    expect.stringMatching(new RegExp(`^https://wa\\.me/${number}\\?text=`))
+                );
+            });
             const first = screen.getByTestId('dt_learn_whatsapp_link_0');
-            const second = screen.getByTestId('dt_learn_whatsapp_link_1');
-            expect(first).toHaveTextContent('WhatsApp +254748404496');
-            expect(second).toHaveTextContent('WhatsApp +13074573763');
-            expect(first).toHaveAttribute('href', expect.stringMatching(/^https:\/\/wa\.me\/254748404496\?text=/));
-            expect(second).toHaveAttribute('href', expect.stringMatching(/^https:\/\/wa\.me\/13074573763\?text=/));
+            expect(screen.getByTestId('dt_learn_whatsapp_group')).toHaveAttribute(
+                'href',
+                expect.stringMatching(/^https:\/\/chat\.whatsapp\.com\//)
+            );
             expect(first).toHaveAttribute('target', '_blank');
             expect(first).toHaveAttribute('rel', expect.stringContaining('noopener'));
         });

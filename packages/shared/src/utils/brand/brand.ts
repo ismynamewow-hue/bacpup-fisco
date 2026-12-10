@@ -329,6 +329,8 @@ export const getCommunityConfig = (): TCommunityConfig => {
 export type TWhatsAppConfig = {
     /** WhatsApp numbers in international form with digits only (no +, spaces or leading zeros), for example 254700000000. */
     numbers: string[];
+    /** Invite link of the WhatsApp group, or '' when none is set. */
+    group_url: string;
 };
 
 const MAX_WHATSAPP_NUMBERS = 5;
@@ -346,18 +348,25 @@ export const normaliseWhatsAppNumber = (value: unknown): string | null => {
     return /^[1-9]\d{7,14}$/.test(digits) ? digits : null;
 };
 
+/** Only a real WhatsApp invite link is accepted, so a typo can never send visitors to another site. */
+export const isWhatsAppGroupUrl = (url: string): boolean =>
+    /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]{10,}(\?[A-Za-z0-9=&_-]*)?$/.test(url);
+
 /** The link that opens a WhatsApp chat with the number, with `message` already typed in the box. */
 export const buildWhatsAppLink = (number: string, message = ''): string =>
     `https://wa.me/${number}${message.trim() ? `?text=${encodeURIComponent(message.trim())}` : ''}`;
 
 /** WhatsApp settings from `whatsapp` in brand.config.json. Numbers that are not valid are dropped, repeats removed. */
 export const getWhatsAppConfig = (): TWhatsAppConfig => {
-    const whatsapp = (config_data as Record<string, unknown>).whatsapp as { numbers?: unknown } | undefined;
+    const whatsapp = (config_data as Record<string, unknown>).whatsapp as
+        | { numbers?: unknown; group_url?: unknown }
+        | undefined;
+    const group = typeof whatsapp?.group_url === 'string' ? whatsapp.group_url.trim() : '';
     const raw = Array.isArray(whatsapp?.numbers) ? whatsapp?.numbers : [];
     const numbers: string[] = [];
     raw.forEach(item => {
         const number = normaliseWhatsAppNumber(item);
         if (number && !numbers.includes(number) && numbers.length < MAX_WHATSAPP_NUMBERS) numbers.push(number);
     });
-    return { numbers };
+    return { numbers, group_url: isWhatsAppGroupUrl(group) ? group : '' };
 };
