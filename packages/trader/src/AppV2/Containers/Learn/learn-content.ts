@@ -252,7 +252,7 @@ export const getTopics = (): TTopic[] => [
                     localize('Real markets (forex, stocks, crypto) respond to news. Simulated ones do not.'),
                     localize('Whatever the market, the payout sets the win rate you need to break even.'),
                 ],
-                try_it: { label: localize('Test it on real ticks'), path: routes.bulk_trader },
+                try_it: { label: localize('Test it on real ticks'), path: `${routes.bulk_trader}?mode=simulator` },
             },
         ],
     },
@@ -299,7 +299,7 @@ export const getTopics = (): TTopic[] => [
                     localize('Doubling after a loss can end an account in a few unlucky trades.'),
                     localize('Collect many trades before you trust a win rate.'),
                 ],
-                try_it: { label: localize('Run the simulator'), path: routes.bulk_trader },
+                try_it: { label: localize('Run the simulator'), path: `${routes.bulk_trader}?mode=simulator` },
             },
             {
                 id: 'risk_basics',
