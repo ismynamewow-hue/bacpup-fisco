@@ -8,6 +8,7 @@ import { Field, money, SelectField, toNumber } from '../StakeTools/stake-tools-u
 import { MAX_TICKS } from './bulk-api';
 import { MARKETS } from './bulk-markets';
 import { MAX_DURATION_TICKS } from './bulk-utils';
+import DigitPicker from './digit-picker';
 import {
     baselineChance,
     digitPercentages,
@@ -20,10 +21,12 @@ import {
     round2,
     sideShares,
     TLiveMode,
+    winningDigits,
 } from './live-bulk-logic';
 import LiveBulkPanel from './live-bulk-panel';
 import { useLiveDigits } from './use-live-digits';
 import { useLiveTrader } from './use-live-trader';
+import { useSideQuotes } from './use-side-quotes';
 
 import './live-bulk.scss';
 
@@ -83,6 +86,47 @@ const LiveBulkView = observer(() => {
         config.needs_barrier ? digitProblem(side.contract_type, barrier_value) : null
     );
     const digit_problem = side_problems.filter(Boolean).join(' ');
+
+    const duration_value = toNumber(duration);
+    const quotes = useSideQuotes(
+        config.sides.map((side, index) => ({
+            contract_type: side.contract_type,
+            barrier: config.needs_barrier ? barrier_value : undefined,
+            is_valid:
+                !side_problems[index] &&
+                stake_value > 0 &&
+                Number.isInteger(duration_value) &&
+                duration_value >= 1 &&
+                duration_value <= MAX_DURATION_TICKS,
+        })),
+        { symbol, duration: duration_value, stake: stake_value, currency }
+    );
+
+    const payoutText = (index: number) => {
+        const quote = quotes[index];
+        if (!quote) return quote === null ? localize('Payout not available') : localize('Payout: ...');
+        return localize('Pays {{payout}} (profit {{profit}})', {
+            payout: money(currency, quote.payout),
+            profit: money(currency, round2(quote.payout - quote.ask_price)),
+        });
+    };
+
+    /** The rules of the chosen contract, in the words of the digit that is picked. */
+    const modeRule = () => {
+        if (mode === 'even_odd') {
+            return localize(
+                'Even wins if the last digit of the final tick is 0, 2, 4, 6 or 8. Odd wins on 1, 3, 5, 7 or 9.'
+            );
+        }
+        if (mode === 'over_under') {
+            return localize(
+                'Over wins if the last digit of the final tick is higher than your digit, Under if it is lower. Your digit itself wins for neither side.'
+            );
+        }
+        return localize(
+            'Matches wins if the last digit of the final tick is your digit. Differs wins if it is any other digit.'
+        );
+    };
 
     /** Why the buttons are off for a reason the user can fix or wait out (a demo-account problem has its own banner). */
     const blockedReason = (): string | null => {
@@ -150,6 +194,24 @@ const LiveBulkView = observer(() => {
 
             <div className='live-bulk__layout'>
                 <section className='live-bulk__trade' aria-label={localize('Bulk Trader')}>
+                    <div className='live-bulk__types' role='group' aria-label={localize('Trade type')}>
+                        {getModes().map(item => (
+                            <button
+                                key={item.mode}
+                                type='button'
+                                className={`live-bulk__type${mode === item.mode ? ' live-bulk__type--active' : ''}`}
+                                aria-pressed={mode === item.mode}
+                                data-testid={`dt_live_mode_${item.mode}`}
+                                onClick={() => changeMode(item.mode)}
+                            >
+                                {item.label}
+                            </button>
+                        ))}
+                    </div>
+                    <p className='live-bulk__rule' data-testid='dt_live_rule'>
+                        {modeRule()}
+                    </p>
+
                     <div className='live-bulk__grid'>
                         <SelectField
                             id='live_symbol'
@@ -158,14 +220,6 @@ const LiveBulkView = observer(() => {
                             value={symbol}
                             options={MARKETS.map(([label, value]) => [localize(label), value])}
                             onChange={setSymbol}
-                        />
-                        <SelectField
-                            id='live_mode'
-                            testid='dt_live_mode'
-                            label={localize('Trade type')}
-                            value={mode}
-                            options={getModes().map(item => [item.label, item.mode])}
-                            onChange={changeMode}
                         />
                         <SelectField
                             id='live_window'
@@ -178,44 +232,24 @@ const LiveBulkView = observer(() => {
                     </div>
 
                     {config.needs_barrier && (
-                        <div
-                            className='live-bulk__picker'
-                            role='group'
-                            aria-labelledby='live_picker_label'
-                            data-testid='dt_live_picker'
-                        >
-                            <span id='live_picker_label' className='live-bulk__caption'>
-                                {mode === 'match_differ'
+                        <DigitPicker
+                            prefix='live'
+                            label={
+                                mode === 'match_differ'
                                     ? localize('Choose your digit')
-                                    : localize('Choose your barrier digit')}
-                            </span>
-                            <div className='live-bulk__picker-row'>
-                                {Array.from({ length: 10 }, (_, digit) => (
-                                    <button
-                                        key={digit}
-                                        type='button'
-                                        className={`live-bulk__pick${barrier_value === digit ? ' live-bulk__pick--active' : ''}`}
-                                        aria-pressed={barrier_value === digit}
-                                        data-testid={`dt_live_pick_${digit}`}
-                                        onClick={() => {
-                                            setBarrier(String(digit));
-                                            setMessage(null);
-                                        }}
-                                    >
-                                        {digit}
-                                    </button>
-                                ))}
-                            </div>
-                            <p className='live-bulk__note' data-testid='dt_live_pick_hint'>
-                                {mode === 'match_differ'
-                                    ? localize(
-                                          'Matches wins if the last digit of the final tick is your digit. Differs wins if it is any other digit.'
-                                      )
-                                    : localize(
-                                          'Over wins if the last digit is higher than your digit (digits 0 to 8). Under wins if it is lower (digits 1 to 9).'
-                                      )}
-                            </p>
-                        </div>
+                                    : localize('Choose your barrier digit')
+                            }
+                            value={barrier_value}
+                            onPick={digit => {
+                                setBarrier(String(digit));
+                                setMessage(null);
+                            }}
+                            hint={
+                                mode === 'match_differ'
+                                    ? localize('Any digit from 0 to 9.')
+                                    : localize('Over takes digits 0 to 8. Under takes digits 1 to 9.')
+                            }
+                        />
                     )}
 
                     <div className='live-bulk__tick' aria-live='off'>
@@ -348,6 +382,16 @@ const LiveBulkView = observer(() => {
                             >
                                 <span className='live-bulk__action-label'>
                                     {config.needs_barrier ? `${side.label} ${barrier_value}` : side.label}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_wins_${index}`}>
+                                    {side_problems[index]
+                                        ? localize('Not offered for this digit')
+                                        : localize('Wins on {{digits}}', {
+                                              digits: winningDigits(side.contract_type, barrier_value).join(' '),
+                                          })}
+                                </span>
+                                <span className='live-bulk__action-odds' data-testid={`dt_live_payout_${index}`}>
+                                    {side_problems[index] ? '-' : payoutText(index)}
                                 </span>
                                 <span className='live-bulk__action-odds' data-testid={`dt_live_odds_${index}`}>
                                     {localize('Chance to win {{odds}}%', {

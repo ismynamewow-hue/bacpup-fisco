@@ -120,15 +120,15 @@ describe('<BulkTrader />', () => {
 
     it('asks for a prediction only on contracts that need one', () => {
         renderPage();
-        expect(screen.queryByTestId('dt_bulk_barrier')).not.toBeInTheDocument();
+        expect(screen.queryByTestId('dt_bulk_picker')).not.toBeInTheDocument();
         fireEvent.change(screen.getByTestId('dt_bulk_contract'), { target: { value: 'DIGITOVER' } });
-        expect(screen.getByTestId('dt_bulk_barrier')).toBeInTheDocument();
+        expect(screen.getByTestId('dt_bulk_picker')).toBeInTheDocument();
     });
 
     it('sends the prediction with the quote request', async () => {
         renderPage();
         fireEvent.change(screen.getByTestId('dt_bulk_contract'), { target: { value: 'DIGITOVER' } });
-        fireEvent.change(screen.getByTestId('dt_bulk_barrier'), { target: { value: '3' } });
+        fireEvent.click(screen.getByTestId('dt_bulk_pick_3'));
         await run();
         expect(mockFetchQuote).toHaveBeenCalledWith(
             expect.objectContaining({ contract_type: 'DIGITOVER', barrier: 3 })
